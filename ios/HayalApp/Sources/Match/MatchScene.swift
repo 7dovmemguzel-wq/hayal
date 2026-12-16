@@ -26,6 +26,12 @@ final class MatchScene: SKScene {
     var onTick: ((Int) -> Void)?
     private var lastReported = -1
 
+    override init(size: CGSize) {
+        super.init(size: size)
+        buildPitch()
+    }
+    required init?(coder: NSCoder) { fatalError("init(coder:) kullanılmıyor") }
+
     func world(_ x: Double, _ y: Double) -> CGPoint {
         CGPoint(x: (y - 34) * Double(Self.S), y: (x - 52.5) * Double(Self.S))
     }
@@ -34,7 +40,6 @@ final class MatchScene: SKScene {
         backgroundColor = SKColor(red: 0.07, green: 0.20, blue: 0.11, alpha: 1)
         scaleMode = .resizeFill
         anchorPoint = CGPoint(x: 0.5, y: 0.5)
-        if children.isEmpty { buildPitch() }
         camera = cam
         if cam.parent == nil { addChild(cam) }
         cam.setScale(0.62)

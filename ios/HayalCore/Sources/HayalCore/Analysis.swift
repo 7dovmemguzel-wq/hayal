@@ -2,7 +2,7 @@ import Foundation
 
 /// Maç sonu açıklaması: yalnızca motorun ürettiği istatistik ve olaylardan çıkarım. Kesin nedensellik iddia etmez;
 /// her gözlem kanıtını (sayılar) ve güven düzeyini taşır.
-public struct Observation: Hashable, Sendable {
+public struct MatchObservation: Hashable, Sendable {
     public enum Confidence: String, Sendable { case zayif = "zayıf", orta, guclu = "güçlü" }
     public enum Tone: String, Sendable { case good, bad, neutral }
     public let title: String
@@ -13,9 +13,9 @@ public struct Observation: Hashable, Sendable {
 
 private func pct(_ a: Double, _ b: Double) -> Int { b > 0 ? Int(jsRound(a / b * 100)) : 0 }
 
-public func explainMatch(_ r: MatchResult, side: Side, startTactic: TacticPreset) -> [Observation] {
+public func explainMatch(_ r: MatchResult, side: Side, startTactic: TacticPreset) -> [MatchObservation] {
     let me = r.stats[side], op = r.stats[other(side)]
-    var obs: [Observation] = []
+    var obs: [MatchObservation] = []
     let gf = r.score[side], ga = r.score[other(side)]
 
     let xgDiff = me.xg - op.xg
