@@ -50,8 +50,7 @@ export function explainMatch(r: MatchResult, side: Side, startTactic: TacticPres
     obs.push({ title: 'Düşük pres rakibe topu bıraktı', evidence: `Topa sahip olma %${pct(me.possessionTicks, me.possessionTicks + op.possessionTicks)}. Rakip ${op.passes} pas denedi (%${pct(op.passesCompleted, op.passes)} isabet).`, confidence: 'orta', tone: 'neutral' });
   }
   if (fitDiff < -0.07) {
-    const [d1, , d3] = me.distanceByThird;
-    obs.push({ title: 'Takım maçın sonunda belirgin şekilde yoruldu', evidence: `Ortalama kondisyon %${Math.round(me.endFitness * 100)} (rakip %${Math.round(op.endFitness * 100)}). Son 30 dakikadaki koşu ilk 30 dakikanın %${pct(d3, d1)}'i.`, confidence: 'orta', tone: 'bad' });
+    obs.push({ title: 'Takım maçın sonunda belirgin şekilde yoruldu', evidence: `Sahadaki oyuncuların maç sonu ortalama kondisyonu %${Math.round(me.endFitness * 100)} (rakip %${Math.round(op.endFitness * 100)}). Yorgunluk hız ve ikili mücadeleleri, daha az ölçüde karar kalitesini düşürür.`, confidence: 'orta', tone: 'bad' });
   }
 
   // 4) Savunma hattı

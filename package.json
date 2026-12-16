@@ -12,10 +12,12 @@
     "typecheck": "tsc --noEmit",
     "gen:world": "tsx scripts/genWorld.ts",
     "batch": "tsx scripts/batch.ts",
-    "match": "tsx scripts/cliMatch.ts"
+    "match": "tsx scripts/cliMatch.ts",
+    "e2e": "node tests/e2e/smoke.mjs"
   },
   "devDependencies": {
     "@types/node": "^22.20.8",
+    "playwright-core": "1.63",
     "tsx": "^4.23.16",
     "typescript": "^7.0.2",
     "vite": "^8.4.4",

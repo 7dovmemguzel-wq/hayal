@@ -193,7 +193,7 @@ export interface PlayerMatchStats {
 /** 2D gösterim için kare kaydı: her saniye 22 oyuncu + top konumu. */
 export interface Frames {
   ticks: number;
-  /** Her kare için: [topX, topY, sahip(0/1/-1), sonra 22 oyuncu × (x,y)] */
+  /** Her kare için: [topX, topY, sahip(0/1/-1), 22 oyuncu × (x,y), 22 oyuncu × kondisyon(0–1)]. Sahadan çıkan oyuncu: x=y=-1 */
   stride: number;
   data: Float32Array;
   /** Her karedeki oyuncu sırası: slot düzeni değişebileceği için kimlik listesi */

@@ -22,6 +22,8 @@ import type {
 } from './types';
 
 export const ENGINE_VERSION = 'hayal-me-0.1';
+/** Kare düzeni: [topX, topY, sahip, 22×(x,y), 22×kondisyon] */
+export const FRAME_STRIDE = 3 + 44 + 22;
 export const PITCH_L = 105;
 export const PITCH_W = 68;
 const HALF = 2700;
@@ -933,6 +935,10 @@ export class MatchSim {
       if (!o || o.sentOff) this.frameBuf.push(-1, -1);
       else this.frameBuf.push(o.x, o.y);
     }
+    for (const t of this.teams) for (let i = 0; i < 11; i++) {
+      const o = t.slots[i];
+      this.frameBuf.push(!o || o.sentOff ? 0 : o.fitness);
+    }
   }
 
   step(): void {
@@ -1022,7 +1028,7 @@ export class MatchSim {
       }
       t.stats.endFitness = n ? fitSum / n : 0;
     }
-    const totalTicks = this.frameBuf.length / 47;
+    const totalTicks = this.frameBuf.length / FRAME_STRIDE;
     return {
       matchId: this.input.matchId,
       seed: this.input.seed,
@@ -1031,7 +1037,7 @@ export class MatchSim {
       events: this.events.slice(),
       stats: [structuredClone(this.teams[0].stats), structuredClone(this.teams[1].stats)],
       players,
-      frames: { ticks: totalTicks, stride: 47, data: new Float32Array(this.frameBuf), playerOrder: this.initialOrder, rosterChanges: this.rosterChanges.slice() },
+      frames: { ticks: totalTicks, stride: FRAME_STRIDE, data: new Float32Array(this.frameBuf), playerOrder: this.initialOrder, rosterChanges: this.rosterChanges.slice() },
       finished: this.finished,
       lastTick: this.tick,
       halftimeTick: this.halftimeTick,
