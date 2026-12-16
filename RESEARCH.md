@@ -71,3 +71,12 @@ maç içinde skor/dakikaya göre müdahale eder ve kayda geçer. **Durum: v0.1'd
 "Sadece önemli anlar" izleme modu. **Durum: değişiklik/taktik devri ve önemli anlar modu v0.1'de var.**
 
 **B7 — Uzun kariyer dengesi (H8) ve hafıza (H10).** Hipotez düzeyinde; uzun simülasyon testleriyle (10+ sezon) ölçülecek. Sonraki aşamalar.
+
+## Önerilen kaynakların değerlendirmesi (2026-12-16)
+
+| Kaynak | Lisans (kontrol edildi) | Karar |
+|---|---|---|
+| StatsBomb Open Data (github.com/statsbomb/open-data) | "StatsBomb Public Data User Agreement" (LICENSE.pdf): madde 1.2.2 verinin **ya da ondan türetilen analizin ticari kullanımını yasaklar**; 1.2.1 dağıtımı yasaklar. | Satılacak/gelir getirecek oyunun motor kalibrasyonunda **kullanılmaz**, repoya veri konmaz. Kalibrasyon hedefleri yayımlanmış toplu istatistiklerden (kaynakla) alınır. Ticari olmayan kişisel inceleme ayrı tutulur. |
+| OpenFoot Manager (openfootmanager/openfootmanager) | GPL-3.0 (Rust) | Yalnızca **tasarım fikri referansı**; kod kopyalanmaz (GPL, kapalı kaynak App Store uygulamasıyla uyumsuz). |
+| fast-check (dubzzz/fast-check) | MIT | **Kullanılıyor**: `tests/property.test.ts`, TS referans motorunda özellik tabanlı testler (geliştirme bağımlılığı, uygulamaya girmez). Swift tarafında aynı fikir kendi seed'li RNG'mizle. |
+| PixiJS | MIT | iOS'ta yerel SpriteKit seçildiği için **kullanılmıyor** (web prototipi için düşünülmüştü). |

@@ -1,0 +1,28 @@
+# XcodeGen proje tanımı. Mac'te: brew install xcodegen && xcodegen generate && open Hayal.xcodeproj
+name: Hayal
+options:
+  bundleIdPrefix: com.hayal
+  deploymentTarget:
+    iOS: "17.0"
+packages:
+  HayalCore:
+    path: ../HayalCore
+targets:
+  Hayal:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    dependencies:
+      - package: HayalCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.hayal.game
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Hayal
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UIUserInterfaceStyle: Dark
+        MARKETING_VERSION: "0.1"
+        CURRENT_PROJECT_VERSION: "1"

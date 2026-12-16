@@ -88,6 +88,7 @@ public struct World: Codable, Sendable {
     public var version: Int
     public var clubs: [Club]
     public var players: [String: Player]
+    public init(version: Int, clubs: [Club], players: [String: Player]) { self.version = version; self.clubs = clubs; self.players = players }
 }
 
 // ---------------- Taktik ----------------
