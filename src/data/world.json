@@ -1,0 +1,6665 @@
+{
+ "version": 1,
+ "clubs": [
+  {
+   "id": "club_kuzey",
+   "name": "Kuzeyrüzgâr SK",
+   "short": "KRZ",
+   "city": "Kıyıkent",
+   "colors": {
+    "primary": "#1f4e9c",
+    "secondary": "#ffffff",
+    "text": "#ffffff"
+   },
+   "reputation": 78,
+   "identity": {
+    "formation": "4-3-3",
+    "mentality": "attacking",
+    "pressing": "high",
+    "line": "high",
+    "passing": "short",
+    "width": "wide"
+   },
+   "playerIds": [
+    "p_01_01",
+    "p_01_02",
+    "p_01_03",
+    "p_01_04",
+    "p_01_05",
+    "p_01_06",
+    "p_01_07",
+    "p_01_08",
+    "p_01_09",
+    "p_01_10",
+    "p_01_11",
+    "p_01_12",
+    "p_01_13",
+    "p_01_14",
+    "p_01_15",
+    "p_01_16",
+    "p_01_17",
+    "p_01_18",
+    "p_01_19",
+    "p_01_20",
+    "p_01_21",
+    "p_01_22",
+    "p_01_23"
+   ]
+  },
+  {
+   "id": "club_liman",
+   "name": "Liman Gücü",
+   "short": "LMG",
+   "city": "Eskiliman",
+   "colors": {
+    "primary": "#c0392b",
+    "secondary": "#1b1b1b",
+    "text": "#ffffff"
+   },
+   "reputation": 74,
+   "identity": {
+    "formation": "4-2-3-1",
+    "mentality": "balanced",
+    "pressing": "mid",
+    "line": "normal",
+    "passing": "mixed",
+    "width": "normal"
+   },
+   "playerIds": [
+    "p_02_01",
+    "p_02_02",
+    "p_02_03",
+    "p_02_04",
+    "p_02_05",
+    "p_02_06",
+    "p_02_07",
+    "p_02_08",
+    "p_02_09",
+    "p_02_10",
+    "p_02_11",
+    "p_02_12",
+    "p_02_13",
+    "p_02_14",
+    "p_02_15",
+    "p_02_16",
+    "p_02_17",
+    "p_02_18",
+    "p_02_19",
+    "p_02_20",
+    "p_02_21",
+    "p_02_22",
+    "p_02_23"
+   ]
+  },
+  {
+   "id": "club_bozkir",
+   "name": "Bozkır FK",
+   "short": "BZK",
+   "city": "Ovacık",
+   "colors": {
+    "primary": "#d4a017",
+    "secondary": "#3b2f1e",
+    "text": "#1b1b1b"
+   },
+   "reputation": 66,
+   "identity": {
+    "formation": "4-4-2",
+    "mentality": "balanced",
+    "pressing": "mid",
+    "line": "normal",
+    "passing": "direct",
+    "width": "wide"
+   },
+   "playerIds": [
+    "p_03_01",
+    "p_03_02",
+    "p_03_03",
+    "p_03_04",
+    "p_03_05",
+    "p_03_06",
+    "p_03_07",
+    "p_03_08",
+    "p_03_09",
+    "p_03_10",
+    "p_03_11",
+    "p_03_12",
+    "p_03_13",
+    "p_03_14",
+    "p_03_15",
+    "p_03_16",
+    "p_03_17",
+    "p_03_18",
+    "p_03_19",
+    "p_03_20",
+    "p_03_21",
+    "p_03_22",
+    "p_03_23"
+   ]
+  },
+  {
+   "id": "club_demirkapi",
+   "name": "Demirkapı Spor",
+   "short": "DMK",
+   "city": "Demirkapı",
+   "colors": {
+    "primary": "#4a4a4a",
+    "secondary": "#f39c12",
+    "text": "#ffffff"
+   },
+   "reputation": 70,
+   "identity": {
+    "formation": "5-3-2",
+    "mentality": "defensive",
+    "pressing": "low",
+    "line": "deep",
+    "passing": "direct",
+    "width": "narrow"
+   },
+   "playerIds": [
+    "p_04_01",
+    "p_04_02",
+    "p_04_03",
+    "p_04_04",
+    "p_04_05",
+    "p_04_06",
+    "p_04_07",
+    "p_04_08",
+    "p_04_09",
+    "p_04_10",
+    "p_04_11",
+    "p_04_12",
+    "p_04_13",
+    "p_04_14",
+    "p_04_15",
+    "p_04_16",
+    "p_04_17",
+    "p_04_18",
+    "p_04_19",
+    "p_04_20",
+    "p_04_21",
+    "p_04_22",
+    "p_04_23"
+   ]
+  },
+  {
+   "id": "club_yesilvadi",
+   "name": "Yeşilvadi",
+   "short": "YVD",
+   "city": "Yeşilvadi",
+   "colors": {
+    "primary": "#1e8449",
+    "secondary": "#f4f1de",
+    "text": "#ffffff"
+   },
+   "reputation": 63,
+   "identity": {
+    "formation": "4-3-3",
+    "mentality": "balanced",
+    "pressing": "mid",
+    "line": "normal",
+    "passing": "short",
+    "width": "normal"
+   },
+   "playerIds": [
+    "p_05_01",
+    "p_05_02",
+    "p_05_03",
+    "p_05_04",
+    "p_05_05",
+    "p_05_06",
+    "p_05_07",
+    "p_05_08",
+    "p_05_09",
+    "p_05_10",
+    "p_05_11",
+    "p_05_12",
+    "p_05_13",
+    "p_05_14",
+    "p_05_15",
+    "p_05_16",
+    "p_05_17",
+    "p_05_18",
+    "p_05_19",
+    "p_05_20",
+    "p_05_21",
+    "p_05_22",
+    "p_05_23"
+   ]
+  },
+  {
+   "id": "club_kartal",
+   "name": "Kartaltepe Gençlik",
+   "short": "KTG",
+   "city": "Kartaltepe",
+   "colors": {
+    "primary": "#6c3483",
+    "secondary": "#f7dc6f",
+    "text": "#ffffff"
+   },
+   "reputation": 58,
+   "identity": {
+    "formation": "4-2-3-1",
+    "mentality": "attacking",
+    "pressing": "high",
+    "line": "normal",
+    "passing": "mixed",
+    "width": "wide"
+   },
+   "playerIds": [
+    "p_06_01",
+    "p_06_02",
+    "p_06_03",
+    "p_06_04",
+    "p_06_05",
+    "p_06_06",
+    "p_06_07",
+    "p_06_08",
+    "p_06_09",
+    "p_06_10",
+    "p_06_11",
+    "p_06_12",
+    "p_06_13",
+    "p_06_14",
+    "p_06_15",
+    "p_06_16",
+    "p_06_17",
+    "p_06_18",
+    "p_06_19",
+    "p_06_20",
+    "p_06_21",
+    "p_06_22",
+    "p_06_23"
+   ]
+  },
+  {
+   "id": "club_mavikoy",
+   "name": "Mavikoy Denizspor",
+   "short": "MVK",
+   "city": "Mavikoy",
+   "colors": {
+    "primary": "#2e86c1",
+    "secondary": "#f8f9f9",
+    "text": "#ffffff"
+   },
+   "reputation": 61,
+   "identity": {
+    "formation": "3-5-2",
+    "mentality": "balanced",
+    "pressing": "mid",
+    "line": "high",
+    "passing": "mixed",
+    "width": "wide"
+   },
+   "playerIds": [
+    "p_07_01",
+    "p_07_02",
+    "p_07_03",
+    "p_07_04",
+    "p_07_05",
+    "p_07_06",
+    "p_07_07",
+    "p_07_08",
+    "p_07_09",
+    "p_07_10",
+    "p_07_11",
+    "p_07_12",
+    "p_07_13",
+    "p_07_14",
+    "p_07_15",
+    "p_07_16",
+    "p_07_17",
+    "p_07_18",
+    "p_07_19",
+    "p_07_20",
+    "p_07_21",
+    "p_07_22",
+    "p_07_23"
+   ]
+  },
+  {
+   "id": "club_cinar",
+   "name": "Çınaraltı Belediye",
+   "short": "ÇNR",
+   "city": "Çınaraltı",
+   "colors": {
+    "primary": "#a04000",
+    "secondary": "#fdebd0",
+    "text": "#ffffff"
+   },
+   "reputation": 55,
+   "identity": {
+    "formation": "4-4-2",
+    "mentality": "defensive",
+    "pressing": "low",
+    "line": "deep",
+    "passing": "direct",
+    "width": "normal"
+   },
+   "playerIds": [
+    "p_08_01",
+    "p_08_02",
+    "p_08_03",
+    "p_08_04",
+    "p_08_05",
+    "p_08_06",
+    "p_08_07",
+    "p_08_08",
+    "p_08_09",
+    "p_08_10",
+    "p_08_11",
+    "p_08_12",
+    "p_08_13",
+    "p_08_14",
+    "p_08_15",
+    "p_08_16",
+    "p_08_17",
+    "p_08_18",
+    "p_08_19",
+    "p_08_20",
+    "p_08_21",
+    "p_08_22",
+    "p_08_23"
+   ]
+  }
+ ],
+ "players": {
+  "p_01_01": {
+   "id": "p_01_01",
+   "name": "Viktor Petrović",
+   "age": 26,
+   "nationality": "Senegal",
+   "role": "GK",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 69,
+    "stamina": 58,
+    "passing": 69,
+    "vision": 62,
+    "dribbling": 45,
+    "finishing": 24,
+    "tackling": 41,
+    "positioning": 83,
+    "heading": 57,
+    "composure": 78,
+    "workRate": 68,
+    "aggression": 74,
+    "goalkeeping": 83
+   },
+   "personality": {
+    "ambition": 18,
+    "temperament": 7,
+    "professionalism": 5,
+    "loyalty": 18
+   },
+   "fitness": 1,
+   "morale": 0.5728089169133455,
+   "shirt": 1
+  },
+  "p_01_02": {
+   "id": "p_01_02",
+   "name": "Polat Kalkan",
+   "age": 28,
+   "nationality": "Türkiye",
+   "role": "GK",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 62,
+    "stamina": 57,
+    "passing": 53,
+    "vision": 73,
+    "dribbling": 41,
+    "finishing": 26,
+    "tackling": 35,
+    "positioning": 80,
+    "heading": 60,
+    "composure": 72,
+    "workRate": 66,
+    "aggression": 44,
+    "goalkeeping": 81
+   },
+   "personality": {
+    "ambition": 17,
+    "temperament": 17,
+    "professionalism": 14,
+    "loyalty": 8
+   },
+   "fitness": 1,
+   "morale": 0.7345238078851253,
+   "shirt": 2
+  },
+  "p_01_03": {
+   "id": "p_01_03",
+   "name": "Halil Akdağ",
+   "age": 21,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [
+    "DM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 67,
+    "stamina": 57,
+    "passing": 55,
+    "vision": 36,
+    "dribbling": 36,
+    "finishing": 56,
+    "tackling": 75,
+    "positioning": 57,
+    "heading": 77,
+    "composure": 59,
+    "workRate": 58,
+    "aggression": 55,
+    "goalkeeping": 19
+   },
+   "personality": {
+    "ambition": 11,
+    "temperament": 16,
+    "professionalism": 8,
+    "loyalty": 18
+   },
+   "fitness": 1,
+   "morale": 0.5306021837168373,
+   "shirt": 3
+  },
+  "p_01_04": {
+   "id": "p_01_04",
+   "name": "Deniz Ocak",
+   "age": 32,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [],
+   "foot": "B",
+   "attrs": {
+    "pace": 43,
+    "stamina": 38,
+    "passing": 61,
+    "vision": 57,
+    "dribbling": 49,
+    "finishing": 42,
+    "tackling": 70,
+    "positioning": 79,
+    "heading": 61,
+    "composure": 58,
+    "workRate": 50,
+    "aggression": 50,
+    "goalkeeping": 19
+   },
+   "personality": {
+    "ambition": 7,
+    "temperament": 10,
+    "professionalism": 5,
+    "loyalty": 3
+   },
+   "fitness": 1,
+   "morale": 0.6993648838251829,
+   "shirt": 4
+  },
+  "p_01_05": {
+   "id": "p_01_05",
+   "name": "Erdem Yazgan",
+   "age": 33,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [
+    "FB"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 63,
+    "stamina": 68,
+    "passing": 62,
+    "vision": 58,
+    "dribbling": 50,
+    "finishing": 27,
+    "tackling": 75,
+    "positioning": 68,
+    "heading": 69,
+    "composure": 66,
+    "workRate": 69,
+    "aggression": 24,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 7,
+    "temperament": 6,
+    "professionalism": 20,
+    "loyalty": 12
+   },
+   "fitness": 1,
+   "morale": 0.5269370645983145,
+   "shirt": 5
+  },
+  "p_01_06": {
+   "id": "p_01_06",
+   "name": "Onur Oral",
+   "age": 33,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 47,
+    "stamina": 67,
+    "passing": 66,
+    "vision": 41,
+    "dribbling": 53,
+    "finishing": 32,
+    "tackling": 72,
+    "positioning": 65,
+    "heading": 79,
+    "composure": 69,
+    "workRate": 70,
+    "aggression": 27,
+    "goalkeeping": 23
+   },
+   "personality": {
+    "ambition": 10,
+    "temperament": 7,
+    "professionalism": 18,
+    "loyalty": 15
+   },
+   "fitness": 1,
+   "morale": 0.6763162519200705,
+   "shirt": 6
+  },
+  "p_01_07": {
+   "id": "p_01_07",
+   "name": "Mert Ateş",
+   "age": 20,
+   "nationality": "Türkiye",
+   "role": "FB",
+   "altRoles": [
+    "W"
+   ],
+   "foot": "L",
+   "attrs": {
+    "pace": 79,
+    "stamina": 86,
+    "passing": 62,
+    "vision": 64,
+    "dribbling": 71,
+    "finishing": 44,
+    "tackling": 71,
+    "positioning": 66,
+    "heading": 77,
+    "composure": 68,
+    "workRate": 74,
+    "aggression": 35,
+    "goalkeeping": 18
+   },
+   "personality": {
+    "ambition": 12,
+    "temperament": 5,
+    "professionalism": 17,
+    "loyalty": 7
+   },
+   "fitness": 1,
+   "morale": 0.5565340951434337,
+   "shirt": 7
+  },
+  "p_01_08": {
+   "id": "p_01_08",
+   "name": "Görkem Ocak",
+   "age": 29,
+   "nationality": "Türkiye",
+   "role": "FB",
+   "altRoles": [
+    "CB"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 74,
+    "stamina": 81,
+    "passing": 67,
+    "vision": 74,
+    "dribbling": 51,
+    "finishing": 56,
+    "tackling": 75,
+    "positioning": 73,
+    "heading": 59,
+    "composure": 67,
+    "workRate": 64,
+    "aggression": 57,
+    "goalkeeping": 23
+   },
+   "personality": {
+    "ambition": 15,
+    "temperament": 14,
+    "professionalism": 10,
+    "loyalty": 9
+   },
+   "fitness": 1,
+   "morale": 0.538135421462357,
+   "shirt": 8
+  },
+  "p_01_09": {
+   "id": "p_01_09",
+   "name": "Koray Doğan",
+   "age": 25,
+   "nationality": "Türkiye",
+   "role": "FB",
+   "altRoles": [
+    "W"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 74,
+    "stamina": 61,
+    "passing": 56,
+    "vision": 56,
+    "dribbling": 57,
+    "finishing": 54,
+    "tackling": 69,
+    "positioning": 63,
+    "heading": 69,
+    "composure": 63,
+    "workRate": 64,
+    "aggression": 38,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 20,
+    "temperament": 14,
+    "professionalism": 5,
+    "loyalty": 11
+   },
+   "fitness": 1,
+   "morale": 0.6503471366595477,
+   "shirt": 9
+  },
+  "p_01_10": {
+   "id": "p_01_10",
+   "name": "Kaan Bulut",
+   "age": 32,
+   "nationality": "Türkiye",
+   "role": "DM",
+   "altRoles": [
+    "CM"
+   ],
+   "foot": "B",
+   "attrs": {
+    "pace": 55,
+    "stamina": 59,
+    "passing": 74,
+    "vision": 67,
+    "dribbling": 72,
+    "finishing": 57,
+    "tackling": 81,
+    "positioning": 72,
+    "heading": 73,
+    "composure": 56,
+    "workRate": 73,
+    "aggression": 15,
+    "goalkeeping": 22
+   },
+   "personality": {
+    "ambition": 10,
+    "temperament": 7,
+    "professionalism": 12,
+    "loyalty": 16
+   },
+   "fitness": 1,
+   "morale": 0.5364913777448237,
+   "shirt": 10
+  },
+  "p_01_11": {
+   "id": "p_01_11",
+   "name": "İlker Coşkun",
+   "age": 18,
+   "nationality": "Türkiye",
+   "role": "DM",
+   "altRoles": [
+    "CM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 69,
+    "stamina": 58,
+    "passing": 67,
+    "vision": 50,
+    "dribbling": 60,
+    "finishing": 58,
+    "tackling": 79,
+    "positioning": 80,
+    "heading": 64,
+    "composure": 49,
+    "workRate": 64,
+    "aggression": 45,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 4,
+    "temperament": 11,
+    "professionalism": 15,
+    "loyalty": 9
+   },
+   "fitness": 1,
+   "morale": 0.5384141726535745,
+   "shirt": 11
+  },
+  "p_01_12": {
+   "id": "p_01_12",
+   "name": "Deniz Balcı",
+   "age": 23,
+   "nationality": "Türkiye",
+   "role": "CM",
+   "altRoles": [],
+   "foot": "B",
+   "attrs": {
+    "pace": 64,
+    "stamina": 61,
+    "passing": 64,
+    "vision": 70,
+    "dribbling": 68,
+    "finishing": 51,
+    "tackling": 61,
+    "positioning": 56,
+    "heading": 57,
+    "composure": 69,
+    "workRate": 64,
+    "aggression": 56,
+    "goalkeeping": 23
+   },
+   "personality": {
+    "ambition": 6,
+    "temperament": 6,
+    "professionalism": 17,
+    "loyalty": 18
+   },
+   "fitness": 1,
+   "morale": 0.7089662546641193,
+   "shirt": 12
+  },
+  "p_01_13": {
+   "id": "p_01_13",
+   "name": "Mert Örs",
+   "age": 33,
+   "nationality": "Türkiye",
+   "role": "CM",
+   "altRoles": [
+    "DM"
+   ],
+   "foot": "B",
+   "attrs": {
+    "pace": 57,
+    "stamina": 77,
+    "passing": 88,
+    "vision": 75,
+    "dribbling": 66,
+    "finishing": 57,
+    "tackling": 78,
+    "positioning": 67,
+    "heading": 62,
+    "composure": 72,
+    "workRate": 83,
+    "aggression": 50,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 14,
+    "temperament": 16,
+    "professionalism": 14,
+    "loyalty": 6
+   },
+   "fitness": 1,
+   "morale": 0.5095543745555915,
+   "shirt": 13
+  },
+  "p_01_14": {
+   "id": "p_01_14",
+   "name": "Ozan Karaca",
+   "age": 23,
+   "nationality": "Türkiye",
+   "role": "CM",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 67,
+    "stamina": 66,
+    "passing": 79,
+    "vision": 82,
+    "dribbling": 66,
+    "finishing": 65,
+    "tackling": 57,
+    "positioning": 61,
+    "heading": 65,
+    "composure": 63,
+    "workRate": 79,
+    "aggression": 52,
+    "goalkeeping": 18
+   },
+   "personality": {
+    "ambition": 4,
+    "temperament": 15,
+    "professionalism": 16,
+    "loyalty": 7
+   },
+   "fitness": 1,
+   "morale": 0.5359075939632021,
+   "shirt": 14
+  },
+  "p_01_15": {
+   "id": "p_01_15",
+   "name": "Barış Bozkurt",
+   "age": 24,
+   "nationality": "Türkiye",
+   "role": "AM",
+   "altRoles": [
+    "W"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 60,
+    "stamina": 68,
+    "passing": 67,
+    "vision": 74,
+    "dribbling": 61,
+    "finishing": 77,
+    "tackling": 50,
+    "positioning": 56,
+    "heading": 60,
+    "composure": 68,
+    "workRate": 62,
+    "aggression": 39,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 11,
+    "temperament": 6,
+    "professionalism": 19,
+    "loyalty": 15
+   },
+   "fitness": 1,
+   "morale": 0.51910874893656,
+   "shirt": 15
+  },
+  "p_01_16": {
+   "id": "p_01_16",
+   "name": "Rüzgar Gündüz",
+   "age": 24,
+   "nationality": "Türkiye",
+   "role": "W",
+   "altRoles": [
+    "ST"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 83,
+    "stamina": 72,
+    "passing": 54,
+    "vision": 79,
+    "dribbling": 72,
+    "finishing": 68,
+    "tackling": 56,
+    "positioning": 79,
+    "heading": 70,
+    "composure": 75,
+    "workRate": 66,
+    "aggression": 28,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 7,
+    "temperament": 20,
+    "professionalism": 8,
+    "loyalty": 14
+   },
+   "fitness": 1,
+   "morale": 0.7458655239315704,
+   "shirt": 16
+  },
+  "p_01_17": {
+   "id": "p_01_17",
+   "name": "Ilgaz Kaplan",
+   "age": 20,
+   "nationality": "Türkiye",
+   "role": "W",
+   "altRoles": [
+    "AM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 82,
+    "stamina": 63,
+    "passing": 60,
+    "vision": 52,
+    "dribbling": 77,
+    "finishing": 63,
+    "tackling": 48,
+    "positioning": 60,
+    "heading": 66,
+    "composure": 58,
+    "workRate": 62,
+    "aggression": 67,
+    "goalkeeping": 25
+   },
+   "personality": {
+    "ambition": 13,
+    "temperament": 17,
+    "professionalism": 11,
+    "loyalty": 19
+   },
+   "fitness": 1,
+   "morale": 0.747956320643425,
+   "shirt": 17
+  },
+  "p_01_18": {
+   "id": "p_01_18",
+   "name": "Fırat Sarıkaya",
+   "age": 21,
+   "nationality": "Türkiye",
+   "role": "W",
+   "altRoles": [
+    "FB"
+   ],
+   "foot": "L",
+   "attrs": {
+    "pace": 84,
+    "stamina": 63,
+    "passing": 67,
+    "vision": 60,
+    "dribbling": 78,
+    "finishing": 56,
+    "tackling": 52,
+    "positioning": 52,
+    "heading": 51,
+    "composure": 64,
+    "workRate": 59,
+    "aggression": 52,
+    "goalkeeping": 22
+   },
+   "personality": {
+    "ambition": 16,
+    "temperament": 8,
+    "professionalism": 9,
+    "loyalty": 20
+   },
+   "fitness": 1,
+   "morale": 0.7458540768711828,
+   "shirt": 18
+  },
+  "p_01_19": {
+   "id": "p_01_19",
+   "name": "Umut Varol",
+   "age": 21,
+   "nationality": "Türkiye",
+   "role": "ST",
+   "altRoles": [
+    "W"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 64,
+    "stamina": 60,
+    "passing": 52,
+    "vision": 50,
+    "dribbling": 42,
+    "finishing": 71,
+    "tackling": 48,
+    "positioning": 56,
+    "heading": 54,
+    "composure": 53,
+    "workRate": 60,
+    "aggression": 15,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 16,
+    "temperament": 4,
+    "professionalism": 13,
+    "loyalty": 10
+   },
+   "fitness": 1,
+   "morale": 0.5627684984938242,
+   "shirt": 19
+  },
+  "p_01_20": {
+   "id": "p_01_20",
+   "name": "Cem Yörük",
+   "age": 34,
+   "nationality": "Türkiye",
+   "role": "ST",
+   "altRoles": [
+    "AM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 58,
+    "stamina": 65,
+    "passing": 63,
+    "vision": 73,
+    "dribbling": 62,
+    "finishing": 74,
+    "tackling": 51,
+    "positioning": 65,
+    "heading": 69,
+    "composure": 56,
+    "workRate": 68,
+    "aggression": 75,
+    "goalkeeping": 20
+   },
+   "personality": {
+    "ambition": 4,
+    "temperament": 14,
+    "professionalism": 15,
+    "loyalty": 8
+   },
+   "fitness": 1,
+   "morale": 0.5539842890575528,
+   "shirt": 20
+  },
+  "p_01_21": {
+   "id": "p_01_21",
+   "name": "Dario Novak",
+   "age": 24,
+   "nationality": "Norveç",
+   "role": "ST",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 80,
+    "stamina": 75,
+    "passing": 71,
+    "vision": 70,
+    "dribbling": 69,
+    "finishing": 80,
+    "tackling": 54,
+    "positioning": 77,
+    "heading": 64,
+    "composure": 70,
+    "workRate": 77,
+    "aggression": 56,
+    "goalkeeping": 25
+   },
+   "personality": {
+    "ambition": 9,
+    "temperament": 14,
+    "professionalism": 19,
+    "loyalty": 5
+   },
+   "fitness": 1,
+   "morale": 0.5813006162061356,
+   "shirt": 21
+  },
+  "p_01_22": {
+   "id": "p_01_22",
+   "name": "Görkem Özkan",
+   "age": 33,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 53,
+    "stamina": 64,
+    "passing": 59,
+    "vision": 68,
+    "dribbling": 45,
+    "finishing": 40,
+    "tackling": 76,
+    "positioning": 69,
+    "heading": 69,
+    "composure": 56,
+    "workRate": 56,
+    "aggression": 15,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 5,
+    "temperament": 12,
+    "professionalism": 10,
+    "loyalty": 13
+   },
+   "fitness": 1,
+   "morale": 0.518606644414831,
+   "shirt": 22
+  },
+  "p_01_23": {
+   "id": "p_01_23",
+   "name": "Tolga Uslu",
+   "age": 29,
+   "nationality": "Türkiye",
+   "role": "CM",
+   "altRoles": [
+    "AM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 68,
+    "stamina": 64,
+    "passing": 69,
+    "vision": 69,
+    "dribbling": 63,
+    "finishing": 50,
+    "tackling": 67,
+    "positioning": 62,
+    "heading": 67,
+    "composure": 65,
+    "workRate": 69,
+    "aggression": 44,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 14,
+    "temperament": 12,
+    "professionalism": 18,
+    "loyalty": 10
+   },
+   "fitness": 1,
+   "morale": 0.7227224754169583,
+   "shirt": 23
+  },
+  "p_02_01": {
+   "id": "p_02_01",
+   "name": "İlker Yörük",
+   "age": 24,
+   "nationality": "Türkiye",
+   "role": "GK",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 46,
+    "stamina": 68,
+    "passing": 53,
+    "vision": 67,
+    "dribbling": 52,
+    "finishing": 29,
+    "tackling": 37,
+    "positioning": 83,
+    "heading": 57,
+    "composure": 81,
+    "workRate": 58,
+    "aggression": 58,
+    "goalkeeping": 96
+   },
+   "personality": {
+    "ambition": 19,
+    "temperament": 7,
+    "professionalism": 15,
+    "loyalty": 9
+   },
+   "fitness": 1,
+   "morale": 0.5954686484765261,
+   "shirt": 1
+  },
+  "p_02_02": {
+   "id": "p_02_02",
+   "name": "Ferit Mutlu",
+   "age": 20,
+   "nationality": "Türkiye",
+   "role": "GK",
+   "altRoles": [],
+   "foot": "B",
+   "attrs": {
+    "pace": 58,
+    "stamina": 59,
+    "passing": 65,
+    "vision": 69,
+    "dribbling": 45,
+    "finishing": 44,
+    "tackling": 38,
+    "positioning": 73,
+    "heading": 59,
+    "composure": 75,
+    "workRate": 70,
+    "aggression": 54,
+    "goalkeeping": 85
+   },
+   "personality": {
+    "ambition": 16,
+    "temperament": 13,
+    "professionalism": 14,
+    "loyalty": 13
+   },
+   "fitness": 1,
+   "morale": 0.683334517176263,
+   "shirt": 2
+  },
+  "p_02_03": {
+   "id": "p_02_03",
+   "name": "Idrissa Petrović",
+   "age": 22,
+   "nationality": "Gana",
+   "role": "CB",
+   "altRoles": [
+    "FB"
+   ],
+   "foot": "L",
+   "attrs": {
+    "pace": 70,
+    "stamina": 59,
+    "passing": 62,
+    "vision": 48,
+    "dribbling": 53,
+    "finishing": 46,
+    "tackling": 77,
+    "positioning": 70,
+    "heading": 64,
+    "composure": 43,
+    "workRate": 72,
+    "aggression": 59,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 20,
+    "temperament": 19,
+    "professionalism": 6,
+    "loyalty": 8
+   },
+   "fitness": 1,
+   "morale": 0.7015925783198327,
+   "shirt": 3
+  },
+  "p_02_04": {
+   "id": "p_02_04",
+   "name": "Elias Kowalski",
+   "age": 20,
+   "nationality": "Sırbistan",
+   "role": "CB",
+   "altRoles": [
+    "DM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 59,
+    "stamina": 67,
+    "passing": 62,
+    "vision": 64,
+    "dribbling": 54,
+    "finishing": 51,
+    "tackling": 86,
+    "positioning": 75,
+    "heading": 94,
+    "composure": 54,
+    "workRate": 60,
+    "aggression": 75,
+    "goalkeeping": 24
+   },
+   "personality": {
+    "ambition": 8,
+    "temperament": 6,
+    "professionalism": 11,
+    "loyalty": 12
+   },
+   "fitness": 1,
+   "morale": 0.6897141852532513,
+   "shirt": 4
+  },
+  "p_02_05": {
+   "id": "p_02_05",
+   "name": "Selim Nalbant",
+   "age": 33,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [
+    "FB"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 42,
+    "stamina": 59,
+    "passing": 58,
+    "vision": 67,
+    "dribbling": 53,
+    "finishing": 45,
+    "tackling": 89,
+    "positioning": 57,
+    "heading": 67,
+    "composure": 67,
+    "workRate": 57,
+    "aggression": 54,
+    "goalkeeping": 20
+   },
+   "personality": {
+    "ambition": 4,
+    "temperament": 8,
+    "professionalism": 4,
+    "loyalty": 18
+   },
+   "fitness": 1,
+   "morale": 0.5602158646215685,
+   "shirt": 5
+  },
+  "p_02_06": {
+   "id": "p_02_06",
+   "name": "Halil Doğan",
+   "age": 29,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [],
+   "foot": "L",
+   "attrs": {
+    "pace": 71,
+    "stamina": 79,
+    "passing": 71,
+    "vision": 64,
+    "dribbling": 54,
+    "finishing": 50,
+    "tackling": 85,
+    "positioning": 78,
+    "heading": 76,
+    "composure": 70,
+    "workRate": 71,
+    "aggression": 31,
+    "goalkeeping": 24
+   },
+   "personality": {
+    "ambition": 5,
+    "temperament": 3,
+    "professionalism": 6,
+    "loyalty": 19
+   },
+   "fitness": 1,
+   "morale": 0.7428960890392773,
+   "shirt": 6
+  },
+  "p_02_07": {
+   "id": "p_02_07",
+   "name": "Bruno Kowalski",
+   "age": 28,
+   "nationality": "Fransa",
+   "role": "FB",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 70,
+    "stamina": 64,
+    "passing": 50,
+    "vision": 63,
+    "dribbling": 52,
+    "finishing": 42,
+    "tackling": 72,
+    "positioning": 66,
+    "heading": 51,
+    "composure": 58,
+    "workRate": 70,
+    "aggression": 58,
+    "goalkeeping": 18
+   },
+   "personality": {
+    "ambition": 4,
+    "temperament": 14,
+    "professionalism": 9,
+    "loyalty": 11
+   },
+   "fitness": 1,
+   "morale": 0.5810609854524955,
+   "shirt": 7
+  },
+  "p_02_08": {
+   "id": "p_02_08",
+   "name": "Taylan Zorlu",
+   "age": 23,
+   "nationality": "Türkiye",
+   "role": "FB",
+   "altRoles": [
+    "CB"
+   ],
+   "foot": "L",
+   "attrs": {
+    "pace": 61,
+    "stamina": 72,
+    "passing": 60,
+    "vision": 45,
+    "dribbling": 58,
+    "finishing": 33,
+    "tackling": 49,
+    "positioning": 57,
+    "heading": 52,
+    "composure": 63,
+    "workRate": 63,
+    "aggression": 73,
+    "goalkeeping": 21
+   },
+   "personality": {
+    "ambition": 7,
+    "temperament": 7,
+    "professionalism": 19,
+    "loyalty": 18
+   },
+   "fitness": 1,
+   "morale": 0.665031414187979,
+   "shirt": 8
+  },
+  "p_02_09": {
+   "id": "p_02_09",
+   "name": "Emre Yalçın",
+   "age": 32,
+   "nationality": "Türkiye",
+   "role": "FB",
+   "altRoles": [
+    "W"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 64,
+    "stamina": 67,
+    "passing": 61,
+    "vision": 84,
+    "dribbling": 58,
+    "finishing": 42,
+    "tackling": 59,
+    "positioning": 58,
+    "heading": 53,
+    "composure": 52,
+    "workRate": 68,
+    "aggression": 57,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 4,
+    "temperament": 15,
+    "professionalism": 12,
+    "loyalty": 3
+   },
+   "fitness": 1,
+   "morale": 0.5576281475368887,
+   "shirt": 9
+  },
+  "p_02_10": {
+   "id": "p_02_10",
+   "name": "Kerem Çakır",
+   "age": 32,
+   "nationality": "Türkiye",
+   "role": "DM",
+   "altRoles": [
+    "CB"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 56,
+    "stamina": 62,
+    "passing": 78,
+    "vision": 64,
+    "dribbling": 52,
+    "finishing": 46,
+    "tackling": 63,
+    "positioning": 64,
+    "heading": 65,
+    "composure": 63,
+    "workRate": 58,
+    "aggression": 29,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 18,
+    "temperament": 15,
+    "professionalism": 19,
+    "loyalty": 13
+   },
+   "fitness": 1,
+   "morale": 0.698677257343661,
+   "shirt": 10
+  },
+  "p_02_11": {
+   "id": "p_02_11",
+   "name": "Kutay Kılınç",
+   "age": 25,
+   "nationality": "Türkiye",
+   "role": "DM",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 73,
+    "stamina": 81,
+    "passing": 63,
+    "vision": 66,
+    "dribbling": 59,
+    "finishing": 74,
+    "tackling": 73,
+    "positioning": 84,
+    "heading": 63,
+    "composure": 48,
+    "workRate": 85,
+    "aggression": 38,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 6,
+    "temperament": 6,
+    "professionalism": 16,
+    "loyalty": 18
+   },
+   "fitness": 1,
+   "morale": 0.6702926745056175,
+   "shirt": 11
+  },
+  "p_02_12": {
+   "id": "p_02_12",
+   "name": "Görkem Kılınç",
+   "age": 28,
+   "nationality": "Türkiye",
+   "role": "CM",
+   "altRoles": [
+    "DM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 56,
+    "stamina": 66,
+    "passing": 58,
+    "vision": 84,
+    "dribbling": 53,
+    "finishing": 54,
+    "tackling": 62,
+    "positioning": 52,
+    "heading": 56,
+    "composure": 46,
+    "workRate": 54,
+    "aggression": 50,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 14,
+    "temperament": 3,
+    "professionalism": 10,
+    "loyalty": 3
+   },
+   "fitness": 1,
+   "morale": 0.7033669555094093,
+   "shirt": 12
+  },
+  "p_02_13": {
+   "id": "p_02_13",
+   "name": "Tuna Yalçın",
+   "age": 33,
+   "nationality": "Türkiye",
+   "role": "CM",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 38,
+    "stamina": 40,
+    "passing": 53,
+    "vision": 47,
+    "dribbling": 51,
+    "finishing": 38,
+    "tackling": 57,
+    "positioning": 47,
+    "heading": 37,
+    "composure": 37,
+    "workRate": 63,
+    "aggression": 61,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 14,
+    "temperament": 6,
+    "professionalism": 13,
+    "loyalty": 16
+   },
+   "fitness": 1,
+   "morale": 0.5535086242016405,
+   "shirt": 13
+  },
+  "p_02_14": {
+   "id": "p_02_14",
+   "name": "Cem Kaplan",
+   "age": 26,
+   "nationality": "Türkiye",
+   "role": "CM",
+   "altRoles": [
+    "AM"
+   ],
+   "foot": "L",
+   "attrs": {
+    "pace": 65,
+    "stamina": 80,
+    "passing": 78,
+    "vision": 89,
+    "dribbling": 57,
+    "finishing": 70,
+    "tackling": 64,
+    "positioning": 55,
+    "heading": 76,
+    "composure": 67,
+    "workRate": 70,
+    "aggression": 38,
+    "goalkeeping": 20
+   },
+   "personality": {
+    "ambition": 7,
+    "temperament": 6,
+    "professionalism": 12,
+    "loyalty": 12
+   },
+   "fitness": 1,
+   "morale": 0.5443024121341296,
+   "shirt": 14
+  },
+  "p_02_15": {
+   "id": "p_02_15",
+   "name": "Halil Ocak",
+   "age": 25,
+   "nationality": "Türkiye",
+   "role": "AM",
+   "altRoles": [
+    "ST"
+   ],
+   "foot": "B",
+   "attrs": {
+    "pace": 64,
+    "stamina": 59,
+    "passing": 64,
+    "vision": 81,
+    "dribbling": 78,
+    "finishing": 55,
+    "tackling": 48,
+    "positioning": 61,
+    "heading": 65,
+    "composure": 68,
+    "workRate": 62,
+    "aggression": 59,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 8,
+    "temperament": 13,
+    "professionalism": 13,
+    "loyalty": 13
+   },
+   "fitness": 1,
+   "morale": 0.6932974915835075,
+   "shirt": 15
+  },
+  "p_02_16": {
+   "id": "p_02_16",
+   "name": "Lars Moreau",
+   "age": 24,
+   "nationality": "Sırbistan",
+   "role": "W",
+   "altRoles": [
+    "FB"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 83,
+    "stamina": 62,
+    "passing": 66,
+    "vision": 76,
+    "dribbling": 87,
+    "finishing": 68,
+    "tackling": 65,
+    "positioning": 69,
+    "heading": 55,
+    "composure": 84,
+    "workRate": 68,
+    "aggression": 67,
+    "goalkeeping": 25
+   },
+   "personality": {
+    "ambition": 16,
+    "temperament": 8,
+    "professionalism": 9,
+    "loyalty": 17
+   },
+   "fitness": 1,
+   "morale": 0.6911765128024854,
+   "shirt": 16
+  },
+  "p_02_17": {
+   "id": "p_02_17",
+   "name": "Umut Sarıkaya",
+   "age": 32,
+   "nationality": "Türkiye",
+   "role": "W",
+   "altRoles": [
+    "ST"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 62,
+    "stamina": 74,
+    "passing": 51,
+    "vision": 50,
+    "dribbling": 68,
+    "finishing": 64,
+    "tackling": 52,
+    "positioning": 62,
+    "heading": 60,
+    "composure": 58,
+    "workRate": 67,
+    "aggression": 63,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 18,
+    "temperament": 20,
+    "professionalism": 19,
+    "loyalty": 5
+   },
+   "fitness": 1,
+   "morale": 0.5351128746988252,
+   "shirt": 17
+  },
+  "p_02_18": {
+   "id": "p_02_18",
+   "name": "Deniz Tekin",
+   "age": 31,
+   "nationality": "Türkiye",
+   "role": "W",
+   "altRoles": [
+    "ST"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 85,
+    "stamina": 76,
+    "passing": 60,
+    "vision": 73,
+    "dribbling": 86,
+    "finishing": 66,
+    "tackling": 51,
+    "positioning": 66,
+    "heading": 53,
+    "composure": 65,
+    "workRate": 51,
+    "aggression": 57,
+    "goalkeeping": 25
+   },
+   "personality": {
+    "ambition": 15,
+    "temperament": 8,
+    "professionalism": 20,
+    "loyalty": 7
+   },
+   "fitness": 1,
+   "morale": 0.557447039638646,
+   "shirt": 18
+  },
+  "p_02_19": {
+   "id": "p_02_19",
+   "name": "Harun Eraslan",
+   "age": 32,
+   "nationality": "Türkiye",
+   "role": "ST",
+   "altRoles": [
+    "W"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 68,
+    "stamina": 68,
+    "passing": 59,
+    "vision": 70,
+    "dribbling": 66,
+    "finishing": 76,
+    "tackling": 51,
+    "positioning": 59,
+    "heading": 68,
+    "composure": 68,
+    "workRate": 53,
+    "aggression": 28,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 14,
+    "temperament": 10,
+    "professionalism": 6,
+    "loyalty": 18
+   },
+   "fitness": 1,
+   "morale": 0.6861309209489264,
+   "shirt": 19
+  },
+  "p_02_20": {
+   "id": "p_02_20",
+   "name": "Yiğit Yörük",
+   "age": 21,
+   "nationality": "Türkiye",
+   "role": "ST",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 47,
+    "stamina": 51,
+    "passing": 66,
+    "vision": 56,
+    "dribbling": 56,
+    "finishing": 75,
+    "tackling": 34,
+    "positioning": 59,
+    "heading": 62,
+    "composure": 71,
+    "workRate": 65,
+    "aggression": 47,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 18,
+    "temperament": 9,
+    "professionalism": 7,
+    "loyalty": 13
+   },
+   "fitness": 1,
+   "morale": 0.545651906344574,
+   "shirt": 20
+  },
+  "p_02_21": {
+   "id": "p_02_21",
+   "name": "Fırat Yalçın",
+   "age": 27,
+   "nationality": "Türkiye",
+   "role": "ST",
+   "altRoles": [
+    "AM"
+   ],
+   "foot": "L",
+   "attrs": {
+    "pace": 76,
+    "stamina": 57,
+    "passing": 71,
+    "vision": 70,
+    "dribbling": 75,
+    "finishing": 79,
+    "tackling": 41,
+    "positioning": 70,
+    "heading": 62,
+    "composure": 61,
+    "workRate": 72,
+    "aggression": 33,
+    "goalkeeping": 25
+   },
+   "personality": {
+    "ambition": 6,
+    "temperament": 3,
+    "professionalism": 5,
+    "loyalty": 15
+   },
+   "fitness": 1,
+   "morale": 0.6537577988347039,
+   "shirt": 21
+  },
+  "p_02_22": {
+   "id": "p_02_22",
+   "name": "Ferit Gürsoy",
+   "age": 25,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [
+    "DM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 61,
+    "stamina": 64,
+    "passing": 73,
+    "vision": 71,
+    "dribbling": 51,
+    "finishing": 41,
+    "tackling": 89,
+    "positioning": 75,
+    "heading": 77,
+    "composure": 64,
+    "workRate": 65,
+    "aggression": 58,
+    "goalkeeping": 19
+   },
+   "personality": {
+    "ambition": 10,
+    "temperament": 3,
+    "professionalism": 5,
+    "loyalty": 8
+   },
+   "fitness": 1,
+   "morale": 0.6514348026248626,
+   "shirt": 22
+  },
+  "p_02_23": {
+   "id": "p_02_23",
+   "name": "Tomás Ruiz",
+   "age": 24,
+   "nationality": "Norveç",
+   "role": "CM",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 67,
+    "stamina": 72,
+    "passing": 89,
+    "vision": 73,
+    "dribbling": 68,
+    "finishing": 70,
+    "tackling": 66,
+    "positioning": 71,
+    "heading": 71,
+    "composure": 70,
+    "workRate": 68,
+    "aggression": 40,
+    "goalkeeping": 22
+   },
+   "personality": {
+    "ambition": 9,
+    "temperament": 4,
+    "professionalism": 17,
+    "loyalty": 7
+   },
+   "fitness": 1,
+   "morale": 0.731145859695971,
+   "shirt": 23
+  },
+  "p_03_01": {
+   "id": "p_03_01",
+   "name": "Fırat Kılınç",
+   "age": 19,
+   "nationality": "Türkiye",
+   "role": "GK",
+   "altRoles": [],
+   "foot": "L",
+   "attrs": {
+    "pace": 49,
+    "stamina": 50,
+    "passing": 49,
+    "vision": 60,
+    "dribbling": 27,
+    "finishing": 31,
+    "tackling": 32,
+    "positioning": 56,
+    "heading": 51,
+    "composure": 69,
+    "workRate": 59,
+    "aggression": 66,
+    "goalkeeping": 63
+   },
+   "personality": {
+    "ambition": 5,
+    "temperament": 8,
+    "professionalism": 7,
+    "loyalty": 12
+   },
+   "fitness": 1,
+   "morale": 0.7237997946213,
+   "shirt": 1
+  },
+  "p_03_02": {
+   "id": "p_03_02",
+   "name": "Zafer Fidan",
+   "age": 24,
+   "nationality": "Türkiye",
+   "role": "GK",
+   "altRoles": [],
+   "foot": "B",
+   "attrs": {
+    "pace": 56,
+    "stamina": 72,
+    "passing": 73,
+    "vision": 64,
+    "dribbling": 48,
+    "finishing": 31,
+    "tackling": 35,
+    "positioning": 65,
+    "heading": 59,
+    "composure": 75,
+    "workRate": 69,
+    "aggression": 53,
+    "goalkeeping": 84
+   },
+   "personality": {
+    "ambition": 10,
+    "temperament": 20,
+    "professionalism": 7,
+    "loyalty": 7
+   },
+   "fitness": 1,
+   "morale": 0.6192720285616815,
+   "shirt": 2
+  },
+  "p_03_03": {
+   "id": "p_03_03",
+   "name": "Koray Tunç",
+   "age": 21,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [],
+   "foot": "B",
+   "attrs": {
+    "pace": 57,
+    "stamina": 54,
+    "passing": 45,
+    "vision": 31,
+    "dribbling": 43,
+    "finishing": 30,
+    "tackling": 65,
+    "positioning": 66,
+    "heading": 72,
+    "composure": 52,
+    "workRate": 49,
+    "aggression": 88,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 7,
+    "temperament": 4,
+    "professionalism": 12,
+    "loyalty": 4
+   },
+   "fitness": 1,
+   "morale": 0.6050385742564686,
+   "shirt": 3
+  },
+  "p_03_04": {
+   "id": "p_03_04",
+   "name": "Erdem Hancı",
+   "age": 25,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [
+    "FB"
+   ],
+   "foot": "B",
+   "attrs": {
+    "pace": 42,
+    "stamina": 43,
+    "passing": 62,
+    "vision": 44,
+    "dribbling": 49,
+    "finishing": 25,
+    "tackling": 63,
+    "positioning": 71,
+    "heading": 53,
+    "composure": 50,
+    "workRate": 54,
+    "aggression": 32,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 13,
+    "temperament": 9,
+    "professionalism": 18,
+    "loyalty": 3
+   },
+   "fitness": 1,
+   "morale": 0.6870477892807685,
+   "shirt": 4
+  },
+  "p_03_05": {
+   "id": "p_03_05",
+   "name": "Rüzgar Korkmaz",
+   "age": 22,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 70,
+    "stamina": 60,
+    "passing": 61,
+    "vision": 59,
+    "dribbling": 43,
+    "finishing": 64,
+    "tackling": 85,
+    "positioning": 75,
+    "heading": 88,
+    "composure": 64,
+    "workRate": 69,
+    "aggression": 59,
+    "goalkeeping": 19
+   },
+   "personality": {
+    "ambition": 10,
+    "temperament": 19,
+    "professionalism": 15,
+    "loyalty": 8
+   },
+   "fitness": 1,
+   "morale": 0.6797829082352109,
+   "shirt": 5
+  },
+  "p_03_06": {
+   "id": "p_03_06",
+   "name": "Ufuk Ocak",
+   "age": 21,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [
+    "DM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 52,
+    "stamina": 57,
+    "passing": 61,
+    "vision": 55,
+    "dribbling": 44,
+    "finishing": 51,
+    "tackling": 68,
+    "positioning": 86,
+    "heading": 87,
+    "composure": 61,
+    "workRate": 60,
+    "aggression": 50,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 11,
+    "temperament": 11,
+    "professionalism": 8,
+    "loyalty": 14
+   },
+   "fitness": 1,
+   "morale": 0.5590380629873835,
+   "shirt": 6
+  },
+  "p_03_07": {
+   "id": "p_03_07",
+   "name": "Ilgaz Pehlivan",
+   "age": 19,
+   "nationality": "Türkiye",
+   "role": "FB",
+   "altRoles": [],
+   "foot": "L",
+   "attrs": {
+    "pace": 54,
+    "stamina": 63,
+    "passing": 60,
+    "vision": 75,
+    "dribbling": 61,
+    "finishing": 44,
+    "tackling": 72,
+    "positioning": 58,
+    "heading": 50,
+    "composure": 61,
+    "workRate": 63,
+    "aggression": 29,
+    "goalkeeping": 17
+   },
+   "personality": {
+    "ambition": 5,
+    "temperament": 8,
+    "professionalism": 19,
+    "loyalty": 11
+   },
+   "fitness": 1,
+   "morale": 0.572633913718164,
+   "shirt": 7
+  },
+  "p_03_08": {
+   "id": "p_03_08",
+   "name": "Taylan Doğan",
+   "age": 34,
+   "nationality": "Türkiye",
+   "role": "FB",
+   "altRoles": [
+    "CB"
+   ],
+   "foot": "L",
+   "attrs": {
+    "pace": 45,
+    "stamina": 63,
+    "passing": 57,
+    "vision": 58,
+    "dribbling": 40,
+    "finishing": 19,
+    "tackling": 63,
+    "positioning": 53,
+    "heading": 44,
+    "composure": 48,
+    "workRate": 57,
+    "aggression": 74,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 7,
+    "temperament": 4,
+    "professionalism": 18,
+    "loyalty": 18
+   },
+   "fitness": 1,
+   "morale": 0.7304217827622779,
+   "shirt": 8
+  },
+  "p_03_09": {
+   "id": "p_03_09",
+   "name": "Nikola Varga",
+   "age": 18,
+   "nationality": "Senegal",
+   "role": "FB",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 53,
+    "stamina": 74,
+    "passing": 47,
+    "vision": 62,
+    "dribbling": 54,
+    "finishing": 44,
+    "tackling": 66,
+    "positioning": 56,
+    "heading": 55,
+    "composure": 70,
+    "workRate": 56,
+    "aggression": 60,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 8,
+    "temperament": 6,
+    "professionalism": 15,
+    "loyalty": 5
+   },
+   "fitness": 1,
+   "morale": 0.5429042240721174,
+   "shirt": 9
+  },
+  "p_03_10": {
+   "id": "p_03_10",
+   "name": "Tolga Zorlu",
+   "age": 22,
+   "nationality": "Türkiye",
+   "role": "DM",
+   "altRoles": [
+    "CM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 49,
+    "stamina": 59,
+    "passing": 46,
+    "vision": 65,
+    "dribbling": 52,
+    "finishing": 42,
+    "tackling": 65,
+    "positioning": 70,
+    "heading": 55,
+    "composure": 51,
+    "workRate": 55,
+    "aggression": 65,
+    "goalkeeping": 19
+   },
+   "personality": {
+    "ambition": 8,
+    "temperament": 15,
+    "professionalism": 4,
+    "loyalty": 12
+   },
+   "fitness": 1,
+   "morale": 0.5641853412962519,
+   "shirt": 10
+  },
+  "p_03_11": {
+   "id": "p_03_11",
+   "name": "Sami Moreau",
+   "age": 29,
+   "nationality": "Nijerya",
+   "role": "DM",
+   "altRoles": [
+    "CB"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 75,
+    "stamina": 59,
+    "passing": 73,
+    "vision": 76,
+    "dribbling": 77,
+    "finishing": 54,
+    "tackling": 72,
+    "positioning": 71,
+    "heading": 73,
+    "composure": 59,
+    "workRate": 71,
+    "aggression": 37,
+    "goalkeeping": 25
+   },
+   "personality": {
+    "ambition": 9,
+    "temperament": 19,
+    "professionalism": 12,
+    "loyalty": 3
+   },
+   "fitness": 1,
+   "morale": 0.5512195484479889,
+   "shirt": 11
+  },
+  "p_03_12": {
+   "id": "p_03_12",
+   "name": "Levent Bozkurt",
+   "age": 33,
+   "nationality": "Türkiye",
+   "role": "CM",
+   "altRoles": [
+    "AM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 57,
+    "stamina": 55,
+    "passing": 63,
+    "vision": 65,
+    "dribbling": 44,
+    "finishing": 46,
+    "tackling": 51,
+    "positioning": 61,
+    "heading": 60,
+    "composure": 60,
+    "workRate": 51,
+    "aggression": 58,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 15,
+    "temperament": 14,
+    "professionalism": 11,
+    "loyalty": 10
+   },
+   "fitness": 1,
+   "morale": 0.5118886649725027,
+   "shirt": 12
+  },
+  "p_03_13": {
+   "id": "p_03_13",
+   "name": "Metin Mutlu",
+   "age": 26,
+   "nationality": "Türkiye",
+   "role": "CM",
+   "altRoles": [
+    "DM"
+   ],
+   "foot": "L",
+   "attrs": {
+    "pace": 58,
+    "stamina": 74,
+    "passing": 62,
+    "vision": 58,
+    "dribbling": 64,
+    "finishing": 61,
+    "tackling": 56,
+    "positioning": 62,
+    "heading": 56,
+    "composure": 53,
+    "workRate": 57,
+    "aggression": 70,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 12,
+    "temperament": 17,
+    "professionalism": 6,
+    "loyalty": 20
+   },
+   "fitness": 1,
+   "morale": 0.5526641610194929,
+   "shirt": 13
+  },
+  "p_03_14": {
+   "id": "p_03_14",
+   "name": "Yusuf Oral",
+   "age": 26,
+   "nationality": "Türkiye",
+   "role": "CM",
+   "altRoles": [
+    "DM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 53,
+    "stamina": 69,
+    "passing": 76,
+    "vision": 63,
+    "dribbling": 56,
+    "finishing": 59,
+    "tackling": 61,
+    "positioning": 62,
+    "heading": 60,
+    "composure": 54,
+    "workRate": 62,
+    "aggression": 25,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 5,
+    "temperament": 10,
+    "professionalism": 16,
+    "loyalty": 12
+   },
+   "fitness": 1,
+   "morale": 0.7055797524517402,
+   "shirt": 14
+  },
+  "p_03_15": {
+   "id": "p_03_15",
+   "name": "Tuna Şahinler",
+   "age": 34,
+   "nationality": "Türkiye",
+   "role": "AM",
+   "altRoles": [
+    "CM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 52,
+    "stamina": 55,
+    "passing": 63,
+    "vision": 77,
+    "dribbling": 74,
+    "finishing": 58,
+    "tackling": 31,
+    "positioning": 40,
+    "heading": 57,
+    "composure": 59,
+    "workRate": 52,
+    "aggression": 52,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 19,
+    "temperament": 16,
+    "professionalism": 18,
+    "loyalty": 13
+   },
+   "fitness": 1,
+   "morale": 0.7448765249573626,
+   "shirt": 15
+  },
+  "p_03_16": {
+   "id": "p_03_16",
+   "name": "Tuna Kalkan",
+   "age": 19,
+   "nationality": "Türkiye",
+   "role": "W",
+   "altRoles": [
+    "AM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 78,
+    "stamina": 56,
+    "passing": 61,
+    "vision": 51,
+    "dribbling": 63,
+    "finishing": 49,
+    "tackling": 46,
+    "positioning": 66,
+    "heading": 30,
+    "composure": 53,
+    "workRate": 47,
+    "aggression": 34,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 20,
+    "temperament": 17,
+    "professionalism": 10,
+    "loyalty": 16
+   },
+   "fitness": 1,
+   "morale": 0.5330939744599164,
+   "shirt": 16
+  },
+  "p_03_17": {
+   "id": "p_03_17",
+   "name": "Yaman Sarıkaya",
+   "age": 30,
+   "nationality": "Türkiye",
+   "role": "W",
+   "altRoles": [
+    "AM"
+   ],
+   "foot": "L",
+   "attrs": {
+    "pace": 80,
+    "stamina": 58,
+    "passing": 77,
+    "vision": 67,
+    "dribbling": 76,
+    "finishing": 52,
+    "tackling": 55,
+    "positioning": 61,
+    "heading": 46,
+    "composure": 72,
+    "workRate": 62,
+    "aggression": 37,
+    "goalkeeping": 18
+   },
+   "personality": {
+    "ambition": 11,
+    "temperament": 20,
+    "professionalism": 16,
+    "loyalty": 12
+   },
+   "fitness": 1,
+   "morale": 0.6683453042642213,
+   "shirt": 17
+  },
+  "p_03_18": {
+   "id": "p_03_18",
+   "name": "Bruno Diallo",
+   "age": 32,
+   "nationality": "Nijerya",
+   "role": "W",
+   "altRoles": [
+    "ST"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 75,
+    "stamina": 58,
+    "passing": 73,
+    "vision": 72,
+    "dribbling": 79,
+    "finishing": 62,
+    "tackling": 50,
+    "positioning": 68,
+    "heading": 59,
+    "composure": 65,
+    "workRate": 58,
+    "aggression": 21,
+    "goalkeeping": 22
+   },
+   "personality": {
+    "ambition": 7,
+    "temperament": 9,
+    "professionalism": 14,
+    "loyalty": 17
+   },
+   "fitness": 1,
+   "morale": 0.5091533062513918,
+   "shirt": 18
+  },
+  "p_03_19": {
+   "id": "p_03_19",
+   "name": "Hakan Özkan",
+   "age": 19,
+   "nationality": "Türkiye",
+   "role": "ST",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 64,
+    "stamina": 71,
+    "passing": 60,
+    "vision": 53,
+    "dribbling": 56,
+    "finishing": 61,
+    "tackling": 38,
+    "positioning": 53,
+    "heading": 49,
+    "composure": 71,
+    "workRate": 63,
+    "aggression": 29,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 12,
+    "temperament": 13,
+    "professionalism": 20,
+    "loyalty": 4
+   },
+   "fitness": 1,
+   "morale": 0.6665437633637339,
+   "shirt": 19
+  },
+  "p_03_20": {
+   "id": "p_03_20",
+   "name": "Serkan Bozkurt",
+   "age": 24,
+   "nationality": "Türkiye",
+   "role": "ST",
+   "altRoles": [],
+   "foot": "L",
+   "attrs": {
+    "pace": 60,
+    "stamina": 50,
+    "passing": 56,
+    "vision": 52,
+    "dribbling": 59,
+    "finishing": 84,
+    "tackling": 40,
+    "positioning": 53,
+    "heading": 49,
+    "composure": 67,
+    "workRate": 68,
+    "aggression": 47,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 19,
+    "temperament": 17,
+    "professionalism": 10,
+    "loyalty": 10
+   },
+   "fitness": 1,
+   "morale": 0.51833019166952,
+   "shirt": 20
+  },
+  "p_03_21": {
+   "id": "p_03_21",
+   "name": "Viktor Kowalski",
+   "age": 27,
+   "nationality": "Fransa",
+   "role": "ST",
+   "altRoles": [
+    "W"
+   ],
+   "foot": "L",
+   "attrs": {
+    "pace": 60,
+    "stamina": 49,
+    "passing": 65,
+    "vision": 48,
+    "dribbling": 56,
+    "finishing": 74,
+    "tackling": 35,
+    "positioning": 50,
+    "heading": 50,
+    "composure": 63,
+    "workRate": 71,
+    "aggression": 28,
+    "goalkeeping": 18
+   },
+   "personality": {
+    "ambition": 5,
+    "temperament": 3,
+    "professionalism": 18,
+    "loyalty": 18
+   },
+   "fitness": 1,
+   "morale": 0.742915092559997,
+   "shirt": 21
+  },
+  "p_03_22": {
+   "id": "p_03_22",
+   "name": "Alp Nalbant",
+   "age": 20,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 73,
+    "stamina": 77,
+    "passing": 75,
+    "vision": 59,
+    "dribbling": 44,
+    "finishing": 40,
+    "tackling": 78,
+    "positioning": 74,
+    "heading": 75,
+    "composure": 54,
+    "workRate": 57,
+    "aggression": 17,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 11,
+    "temperament": 16,
+    "professionalism": 11,
+    "loyalty": 9
+   },
+   "fitness": 1,
+   "morale": 0.6272854742128402,
+   "shirt": 22
+  },
+  "p_03_23": {
+   "id": "p_03_23",
+   "name": "Lars Silva",
+   "age": 24,
+   "nationality": "Norveç",
+   "role": "CM",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 63,
+    "stamina": 68,
+    "passing": 67,
+    "vision": 63,
+    "dribbling": 70,
+    "finishing": 65,
+    "tackling": 64,
+    "positioning": 58,
+    "heading": 56,
+    "composure": 69,
+    "workRate": 74,
+    "aggression": 17,
+    "goalkeeping": 17
+   },
+   "personality": {
+    "ambition": 20,
+    "temperament": 15,
+    "professionalism": 16,
+    "loyalty": 20
+   },
+   "fitness": 1,
+   "morale": 0.5574561143293977,
+   "shirt": 23
+  },
+  "p_04_01": {
+   "id": "p_04_01",
+   "name": "Idrissa Diallo",
+   "age": 22,
+   "nationality": "Macaristan",
+   "role": "GK",
+   "altRoles": [],
+   "foot": "B",
+   "attrs": {
+    "pace": 59,
+    "stamina": 66,
+    "passing": 55,
+    "vision": 54,
+    "dribbling": 33,
+    "finishing": 37,
+    "tackling": 53,
+    "positioning": 79,
+    "heading": 56,
+    "composure": 79,
+    "workRate": 65,
+    "aggression": 57,
+    "goalkeeping": 81
+   },
+   "personality": {
+    "ambition": 18,
+    "temperament": 3,
+    "professionalism": 14,
+    "loyalty": 12
+   },
+   "fitness": 1,
+   "morale": 0.5401634654263034,
+   "shirt": 1
+  },
+  "p_04_02": {
+   "id": "p_04_02",
+   "name": "Bruno Haugen",
+   "age": 29,
+   "nationality": "Çekya",
+   "role": "GK",
+   "altRoles": [],
+   "foot": "B",
+   "attrs": {
+    "pace": 64,
+    "stamina": 64,
+    "passing": 63,
+    "vision": 68,
+    "dribbling": 48,
+    "finishing": 27,
+    "tackling": 40,
+    "positioning": 59,
+    "heading": 54,
+    "composure": 82,
+    "workRate": 71,
+    "aggression": 56,
+    "goalkeeping": 82
+   },
+   "personality": {
+    "ambition": 17,
+    "temperament": 9,
+    "professionalism": 6,
+    "loyalty": 17
+   },
+   "fitness": 1,
+   "morale": 0.6456552484305575,
+   "shirt": 2
+  },
+  "p_04_03": {
+   "id": "p_04_03",
+   "name": "Fırat Kaplan",
+   "age": 34,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [
+    "FB"
+   ],
+   "foot": "L",
+   "attrs": {
+    "pace": 36,
+    "stamina": 43,
+    "passing": 45,
+    "vision": 34,
+    "dribbling": 40,
+    "finishing": 20,
+    "tackling": 57,
+    "positioning": 65,
+    "heading": 55,
+    "composure": 50,
+    "workRate": 36,
+    "aggression": 27,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 19,
+    "temperament": 18,
+    "professionalism": 14,
+    "loyalty": 10
+   },
+   "fitness": 1,
+   "morale": 0.5392515361891128,
+   "shirt": 3
+  },
+  "p_04_04": {
+   "id": "p_04_04",
+   "name": "Polat Yalçın",
+   "age": 30,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [
+    "DM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 61,
+    "stamina": 54,
+    "passing": 44,
+    "vision": 45,
+    "dribbling": 42,
+    "finishing": 42,
+    "tackling": 59,
+    "positioning": 59,
+    "heading": 74,
+    "composure": 62,
+    "workRate": 54,
+    "aggression": 46,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 16,
+    "temperament": 4,
+    "professionalism": 4,
+    "loyalty": 10
+   },
+   "fitness": 1,
+   "morale": 0.6642500226735137,
+   "shirt": 4
+  },
+  "p_04_05": {
+   "id": "p_04_05",
+   "name": "Mikael Costa",
+   "age": 21,
+   "nationality": "Portekiz",
+   "role": "CB",
+   "altRoles": [
+    "FB"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 54,
+    "stamina": 70,
+    "passing": 68,
+    "vision": 53,
+    "dribbling": 49,
+    "finishing": 45,
+    "tackling": 82,
+    "positioning": 70,
+    "heading": 74,
+    "composure": 59,
+    "workRate": 60,
+    "aggression": 66,
+    "goalkeeping": 20
+   },
+   "personality": {
+    "ambition": 4,
+    "temperament": 8,
+    "professionalism": 11,
+    "loyalty": 15
+   },
+   "fitness": 1,
+   "morale": 0.544177474163007,
+   "shirt": 5
+  },
+  "p_04_06": {
+   "id": "p_04_06",
+   "name": "Deniz Uslu",
+   "age": 20,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 56,
+    "stamina": 50,
+    "passing": 49,
+    "vision": 49,
+    "dribbling": 36,
+    "finishing": 29,
+    "tackling": 67,
+    "positioning": 46,
+    "heading": 74,
+    "composure": 54,
+    "workRate": 56,
+    "aggression": 61,
+    "goalkeeping": 22
+   },
+   "personality": {
+    "ambition": 13,
+    "temperament": 16,
+    "professionalism": 17,
+    "loyalty": 16
+   },
+   "fitness": 1,
+   "morale": 0.7408963449415751,
+   "shirt": 6
+  },
+  "p_04_07": {
+   "id": "p_04_07",
+   "name": "Cem Korkmaz",
+   "age": 19,
+   "nationality": "Türkiye",
+   "role": "FB",
+   "altRoles": [
+    "CB"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 69,
+    "stamina": 57,
+    "passing": 54,
+    "vision": 63,
+    "dribbling": 64,
+    "finishing": 37,
+    "tackling": 58,
+    "positioning": 60,
+    "heading": 51,
+    "composure": 66,
+    "workRate": 60,
+    "aggression": 75,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 14,
+    "temperament": 13,
+    "professionalism": 19,
+    "loyalty": 12
+   },
+   "fitness": 1,
+   "morale": 0.720188072999008,
+   "shirt": 7
+  },
+  "p_04_08": {
+   "id": "p_04_08",
+   "name": "Kerem Kılınç",
+   "age": 34,
+   "nationality": "Türkiye",
+   "role": "FB",
+   "altRoles": [
+    "CB"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 49,
+    "stamina": 61,
+    "passing": 56,
+    "vision": 57,
+    "dribbling": 69,
+    "finishing": 43,
+    "tackling": 61,
+    "positioning": 51,
+    "heading": 68,
+    "composure": 59,
+    "workRate": 55,
+    "aggression": 35,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 9,
+    "temperament": 9,
+    "professionalism": 15,
+    "loyalty": 17
+   },
+   "fitness": 1,
+   "morale": 0.5590611133957282,
+   "shirt": 8
+  },
+  "p_04_09": {
+   "id": "p_04_09",
+   "name": "Rüzgar Sarıkaya",
+   "age": 27,
+   "nationality": "Türkiye",
+   "role": "FB",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 95,
+    "stamina": 79,
+    "passing": 75,
+    "vision": 75,
+    "dribbling": 60,
+    "finishing": 44,
+    "tackling": 84,
+    "positioning": 72,
+    "heading": 64,
+    "composure": 70,
+    "workRate": 61,
+    "aggression": 46,
+    "goalkeeping": 25
+   },
+   "personality": {
+    "ambition": 11,
+    "temperament": 3,
+    "professionalism": 18,
+    "loyalty": 10
+   },
+   "fitness": 1,
+   "morale": 0.6785547324689105,
+   "shirt": 9
+  },
+  "p_04_10": {
+   "id": "p_04_10",
+   "name": "Kofi Haugen",
+   "age": 29,
+   "nationality": "Portekiz",
+   "role": "DM",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 60,
+    "stamina": 71,
+    "passing": 62,
+    "vision": 38,
+    "dribbling": 65,
+    "finishing": 67,
+    "tackling": 62,
+    "positioning": 75,
+    "heading": 73,
+    "composure": 61,
+    "workRate": 70,
+    "aggression": 41,
+    "goalkeeping": 24
+   },
+   "personality": {
+    "ambition": 9,
+    "temperament": 4,
+    "professionalism": 10,
+    "loyalty": 20
+   },
+   "fitness": 1,
+   "morale": 0.6994005749002099,
+   "shirt": 10
+  },
+  "p_04_11": {
+   "id": "p_04_11",
+   "name": "Berk Eraslan",
+   "age": 23,
+   "nationality": "Türkiye",
+   "role": "DM",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 69,
+    "stamina": 55,
+    "passing": 68,
+    "vision": 67,
+    "dribbling": 61,
+    "finishing": 56,
+    "tackling": 67,
+    "positioning": 63,
+    "heading": 69,
+    "composure": 66,
+    "workRate": 76,
+    "aggression": 56,
+    "goalkeeping": 18
+   },
+   "personality": {
+    "ambition": 20,
+    "temperament": 19,
+    "professionalism": 5,
+    "loyalty": 8
+   },
+   "fitness": 1,
+   "morale": 0.5410171688999981,
+   "shirt": 11
+  },
+  "p_04_12": {
+   "id": "p_04_12",
+   "name": "Barış Yalçın",
+   "age": 33,
+   "nationality": "Türkiye",
+   "role": "CM",
+   "altRoles": [
+    "AM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 55,
+    "stamina": 62,
+    "passing": 65,
+    "vision": 64,
+    "dribbling": 57,
+    "finishing": 49,
+    "tackling": 36,
+    "positioning": 59,
+    "heading": 65,
+    "composure": 57,
+    "workRate": 75,
+    "aggression": 37,
+    "goalkeeping": 17
+   },
+   "personality": {
+    "ambition": 9,
+    "temperament": 5,
+    "professionalism": 14,
+    "loyalty": 9
+   },
+   "fitness": 1,
+   "morale": 0.6059957565157674,
+   "shirt": 12
+  },
+  "p_04_13": {
+   "id": "p_04_13",
+   "name": "Tolga Oral",
+   "age": 23,
+   "nationality": "Türkiye",
+   "role": "CM",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 59,
+    "stamina": 61,
+    "passing": 44,
+    "vision": 72,
+    "dribbling": 32,
+    "finishing": 46,
+    "tackling": 64,
+    "positioning": 70,
+    "heading": 46,
+    "composure": 56,
+    "workRate": 61,
+    "aggression": 44,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 14,
+    "temperament": 12,
+    "professionalism": 19,
+    "loyalty": 16
+   },
+   "fitness": 1,
+   "morale": 0.7077585944789462,
+   "shirt": 13
+  },
+  "p_04_14": {
+   "id": "p_04_14",
+   "name": "Yusuf Sezer",
+   "age": 18,
+   "nationality": "Türkiye",
+   "role": "CM",
+   "altRoles": [
+    "DM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 53,
+    "stamina": 46,
+    "passing": 60,
+    "vision": 67,
+    "dribbling": 66,
+    "finishing": 60,
+    "tackling": 67,
+    "positioning": 73,
+    "heading": 66,
+    "composure": 58,
+    "workRate": 71,
+    "aggression": 60,
+    "goalkeeping": 25
+   },
+   "personality": {
+    "ambition": 16,
+    "temperament": 9,
+    "professionalism": 4,
+    "loyalty": 8
+   },
+   "fitness": 1,
+   "morale": 0.7415883166249841,
+   "shirt": 14
+  },
+  "p_04_15": {
+   "id": "p_04_15",
+   "name": "Nazım Pehlivan",
+   "age": 25,
+   "nationality": "Türkiye",
+   "role": "AM",
+   "altRoles": [
+    "ST"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 60,
+    "stamina": 45,
+    "passing": 60,
+    "vision": 71,
+    "dribbling": 56,
+    "finishing": 56,
+    "tackling": 39,
+    "positioning": 58,
+    "heading": 45,
+    "composure": 51,
+    "workRate": 61,
+    "aggression": 28,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 4,
+    "temperament": 3,
+    "professionalism": 11,
+    "loyalty": 18
+   },
+   "fitness": 1,
+   "morale": 0.6041648184764199,
+   "shirt": 15
+  },
+  "p_04_16": {
+   "id": "p_04_16",
+   "name": "Dario Ruiz",
+   "age": 19,
+   "nationality": "Senegal",
+   "role": "W",
+   "altRoles": [
+    "AM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 81,
+    "stamina": 61,
+    "passing": 65,
+    "vision": 48,
+    "dribbling": 77,
+    "finishing": 58,
+    "tackling": 34,
+    "positioning": 49,
+    "heading": 50,
+    "composure": 62,
+    "workRate": 54,
+    "aggression": 55,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 18,
+    "temperament": 10,
+    "professionalism": 11,
+    "loyalty": 14
+   },
+   "fitness": 1,
+   "morale": 0.6719642663374543,
+   "shirt": 16
+  },
+  "p_04_17": {
+   "id": "p_04_17",
+   "name": "Jonas Mensah",
+   "age": 34,
+   "nationality": "İsveç",
+   "role": "W",
+   "altRoles": [
+    "ST"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 50,
+    "stamina": 61,
+    "passing": 57,
+    "vision": 41,
+    "dribbling": 50,
+    "finishing": 44,
+    "tackling": 26,
+    "positioning": 68,
+    "heading": 51,
+    "composure": 38,
+    "workRate": 44,
+    "aggression": 54,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 10,
+    "temperament": 18,
+    "professionalism": 15,
+    "loyalty": 4
+   },
+   "fitness": 1,
+   "morale": 0.5924162192968652,
+   "shirt": 17
+  },
+  "p_04_18": {
+   "id": "p_04_18",
+   "name": "Taylan Kalkan",
+   "age": 27,
+   "nationality": "Türkiye",
+   "role": "W",
+   "altRoles": [
+    "FB"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 67,
+    "stamina": 76,
+    "passing": 69,
+    "vision": 72,
+    "dribbling": 78,
+    "finishing": 57,
+    "tackling": 59,
+    "positioning": 64,
+    "heading": 53,
+    "composure": 73,
+    "workRate": 59,
+    "aggression": 31,
+    "goalkeeping": 23
+   },
+   "personality": {
+    "ambition": 5,
+    "temperament": 12,
+    "professionalism": 14,
+    "loyalty": 15
+   },
+   "fitness": 1,
+   "morale": 0.7232722076005302,
+   "shirt": 18
+  },
+  "p_04_19": {
+   "id": "p_04_19",
+   "name": "Alp Korkmaz",
+   "age": 27,
+   "nationality": "Türkiye",
+   "role": "ST",
+   "altRoles": [
+    "AM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 62,
+    "stamina": 51,
+    "passing": 60,
+    "vision": 53,
+    "dribbling": 56,
+    "finishing": 81,
+    "tackling": 32,
+    "positioning": 51,
+    "heading": 45,
+    "composure": 55,
+    "workRate": 55,
+    "aggression": 56,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 15,
+    "temperament": 16,
+    "professionalism": 8,
+    "loyalty": 10
+   },
+   "fitness": 1,
+   "morale": 0.7135210810811259,
+   "shirt": 19
+  },
+  "p_04_20": {
+   "id": "p_04_20",
+   "name": "Yaman Nalbant",
+   "age": 27,
+   "nationality": "Türkiye",
+   "role": "ST",
+   "altRoles": [
+    "W"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 83,
+    "stamina": 65,
+    "passing": 72,
+    "vision": 71,
+    "dribbling": 59,
+    "finishing": 86,
+    "tackling": 36,
+    "positioning": 68,
+    "heading": 66,
+    "composure": 77,
+    "workRate": 63,
+    "aggression": 47,
+    "goalkeeping": 25
+   },
+   "personality": {
+    "ambition": 17,
+    "temperament": 11,
+    "professionalism": 19,
+    "loyalty": 15
+   },
+   "fitness": 1,
+   "morale": 0.6672724534291774,
+   "shirt": 20
+  },
+  "p_04_21": {
+   "id": "p_04_21",
+   "name": "Fırat Bozkurt",
+   "age": 28,
+   "nationality": "Türkiye",
+   "role": "ST",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 69,
+    "stamina": 57,
+    "passing": 69,
+    "vision": 55,
+    "dribbling": 46,
+    "finishing": 73,
+    "tackling": 39,
+    "positioning": 57,
+    "heading": 65,
+    "composure": 70,
+    "workRate": 62,
+    "aggression": 32,
+    "goalkeeping": 20
+   },
+   "personality": {
+    "ambition": 7,
+    "temperament": 15,
+    "professionalism": 18,
+    "loyalty": 19
+   },
+   "fitness": 1,
+   "morale": 0.5868463021470234,
+   "shirt": 21
+  },
+  "p_04_22": {
+   "id": "p_04_22",
+   "name": "Fırat Gürsoy",
+   "age": 31,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [
+    "DM"
+   ],
+   "foot": "L",
+   "attrs": {
+    "pace": 48,
+    "stamina": 66,
+    "passing": 75,
+    "vision": 48,
+    "dribbling": 42,
+    "finishing": 50,
+    "tackling": 75,
+    "positioning": 72,
+    "heading": 71,
+    "composure": 57,
+    "workRate": 63,
+    "aggression": 48,
+    "goalkeeping": 16
+   },
+   "personality": {
+    "ambition": 18,
+    "temperament": 12,
+    "professionalism": 17,
+    "loyalty": 13
+   },
+   "fitness": 1,
+   "morale": 0.5597955110133626,
+   "shirt": 22
+  },
+  "p_04_23": {
+   "id": "p_04_23",
+   "name": "Umut Sezer",
+   "age": 30,
+   "nationality": "Türkiye",
+   "role": "CM",
+   "altRoles": [
+    "DM"
+   ],
+   "foot": "L",
+   "attrs": {
+    "pace": 60,
+    "stamina": 61,
+    "passing": 71,
+    "vision": 68,
+    "dribbling": 48,
+    "finishing": 49,
+    "tackling": 59,
+    "positioning": 49,
+    "heading": 48,
+    "composure": 59,
+    "workRate": 62,
+    "aggression": 53,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 15,
+    "temperament": 13,
+    "professionalism": 18,
+    "loyalty": 5
+   },
+   "fitness": 1,
+   "morale": 0.561756337992847,
+   "shirt": 23
+  },
+  "p_05_01": {
+   "id": "p_05_01",
+   "name": "Ufuk Balcı",
+   "age": 33,
+   "nationality": "Türkiye",
+   "role": "GK",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 50,
+    "stamina": 51,
+    "passing": 43,
+    "vision": 58,
+    "dribbling": 27,
+    "finishing": 25,
+    "tackling": 26,
+    "positioning": 69,
+    "heading": 46,
+    "composure": 55,
+    "workRate": 60,
+    "aggression": 25,
+    "goalkeeping": 80
+   },
+   "personality": {
+    "ambition": 18,
+    "temperament": 6,
+    "professionalism": 16,
+    "loyalty": 4
+   },
+   "fitness": 1,
+   "morale": 0.65042913868092,
+   "shirt": 1
+  },
+  "p_05_02": {
+   "id": "p_05_02",
+   "name": "Kaan Karaca",
+   "age": 18,
+   "nationality": "Türkiye",
+   "role": "GK",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 52,
+    "stamina": 54,
+    "passing": 51,
+    "vision": 56,
+    "dribbling": 34,
+    "finishing": 18,
+    "tackling": 34,
+    "positioning": 59,
+    "heading": 53,
+    "composure": 50,
+    "workRate": 59,
+    "aggression": 57,
+    "goalkeeping": 84
+   },
+   "personality": {
+    "ambition": 17,
+    "temperament": 7,
+    "professionalism": 4,
+    "loyalty": 3
+   },
+   "fitness": 1,
+   "morale": 0.5017631879309192,
+   "shirt": 2
+  },
+  "p_05_03": {
+   "id": "p_05_03",
+   "name": "Tuna Çakır",
+   "age": 26,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [
+    "DM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 71,
+    "stamina": 81,
+    "passing": 51,
+    "vision": 80,
+    "dribbling": 53,
+    "finishing": 52,
+    "tackling": 69,
+    "positioning": 65,
+    "heading": 77,
+    "composure": 57,
+    "workRate": 52,
+    "aggression": 23,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 14,
+    "temperament": 19,
+    "professionalism": 18,
+    "loyalty": 4
+   },
+   "fitness": 1,
+   "morale": 0.7480570095940493,
+   "shirt": 3
+  },
+  "p_05_04": {
+   "id": "p_05_04",
+   "name": "Koray Sarıkaya",
+   "age": 20,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [
+    "FB"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 49,
+    "stamina": 64,
+    "passing": 53,
+    "vision": 33,
+    "dribbling": 35,
+    "finishing": 24,
+    "tackling": 61,
+    "positioning": 48,
+    "heading": 58,
+    "composure": 56,
+    "workRate": 53,
+    "aggression": 58,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 20,
+    "temperament": 19,
+    "professionalism": 12,
+    "loyalty": 3
+   },
+   "fitness": 1,
+   "morale": 0.6525634187855758,
+   "shirt": 4
+  },
+  "p_05_05": {
+   "id": "p_05_05",
+   "name": "Rüzgar Hancı",
+   "age": 30,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [
+    "DM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 67,
+    "stamina": 60,
+    "passing": 46,
+    "vision": 43,
+    "dribbling": 47,
+    "finishing": 43,
+    "tackling": 60,
+    "positioning": 79,
+    "heading": 70,
+    "composure": 62,
+    "workRate": 69,
+    "aggression": 46,
+    "goalkeeping": 25
+   },
+   "personality": {
+    "ambition": 19,
+    "temperament": 5,
+    "professionalism": 16,
+    "loyalty": 6
+   },
+   "fitness": 1,
+   "morale": 0.7066084995749407,
+   "shirt": 5
+  },
+  "p_05_06": {
+   "id": "p_05_06",
+   "name": "Halil Balcı",
+   "age": 24,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [
+    "DM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 49,
+    "stamina": 56,
+    "passing": 59,
+    "vision": 47,
+    "dribbling": 34,
+    "finishing": 28,
+    "tackling": 80,
+    "positioning": 77,
+    "heading": 64,
+    "composure": 51,
+    "workRate": 62,
+    "aggression": 54,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 13,
+    "temperament": 17,
+    "professionalism": 15,
+    "loyalty": 12
+   },
+   "fitness": 1,
+   "morale": 0.5989894258091226,
+   "shirt": 6
+  },
+  "p_05_07": {
+   "id": "p_05_07",
+   "name": "Ozan Işıklar",
+   "age": 24,
+   "nationality": "Türkiye",
+   "role": "FB",
+   "altRoles": [
+    "CB"
+   ],
+   "foot": "B",
+   "attrs": {
+    "pace": 76,
+    "stamina": 78,
+    "passing": 53,
+    "vision": 71,
+    "dribbling": 70,
+    "finishing": 48,
+    "tackling": 58,
+    "positioning": 67,
+    "heading": 61,
+    "composure": 77,
+    "workRate": 61,
+    "aggression": 60,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 16,
+    "temperament": 15,
+    "professionalism": 19,
+    "loyalty": 11
+   },
+   "fitness": 1,
+   "morale": 0.5128815046628006,
+   "shirt": 7
+  },
+  "p_05_08": {
+   "id": "p_05_08",
+   "name": "Rüzgar Pehlivan",
+   "age": 32,
+   "nationality": "Türkiye",
+   "role": "FB",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 54,
+    "stamina": 74,
+    "passing": 61,
+    "vision": 48,
+    "dribbling": 70,
+    "finishing": 48,
+    "tackling": 64,
+    "positioning": 55,
+    "heading": 59,
+    "composure": 56,
+    "workRate": 69,
+    "aggression": 48,
+    "goalkeeping": 17
+   },
+   "personality": {
+    "ambition": 4,
+    "temperament": 13,
+    "professionalism": 6,
+    "loyalty": 20
+   },
+   "fitness": 1,
+   "morale": 0.6404859893373214,
+   "shirt": 8
+  },
+  "p_05_09": {
+   "id": "p_05_09",
+   "name": "Ilgaz Doğan",
+   "age": 19,
+   "nationality": "Türkiye",
+   "role": "FB",
+   "altRoles": [
+    "W"
+   ],
+   "foot": "B",
+   "attrs": {
+    "pace": 60,
+    "stamina": 70,
+    "passing": 51,
+    "vision": 50,
+    "dribbling": 38,
+    "finishing": 24,
+    "tackling": 56,
+    "positioning": 50,
+    "heading": 26,
+    "composure": 52,
+    "workRate": 56,
+    "aggression": 54,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 4,
+    "temperament": 18,
+    "professionalism": 5,
+    "loyalty": 7
+   },
+   "fitness": 1,
+   "morale": 0.7126347139128484,
+   "shirt": 9
+  },
+  "p_05_10": {
+   "id": "p_05_10",
+   "name": "Erdem Ocak",
+   "age": 18,
+   "nationality": "Türkiye",
+   "role": "DM",
+   "altRoles": [
+    "CB"
+   ],
+   "foot": "B",
+   "attrs": {
+    "pace": 41,
+    "stamina": 50,
+    "passing": 52,
+    "vision": 56,
+    "dribbling": 54,
+    "finishing": 31,
+    "tackling": 66,
+    "positioning": 52,
+    "heading": 46,
+    "composure": 49,
+    "workRate": 49,
+    "aggression": 51,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 10,
+    "temperament": 17,
+    "professionalism": 16,
+    "loyalty": 14
+   },
+   "fitness": 1,
+   "morale": 0.7461346542695537,
+   "shirt": 10
+  },
+  "p_05_11": {
+   "id": "p_05_11",
+   "name": "Lars Haugen",
+   "age": 28,
+   "nationality": "Nijerya",
+   "role": "DM",
+   "altRoles": [
+    "CM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 65,
+    "stamina": 52,
+    "passing": 63,
+    "vision": 60,
+    "dribbling": 68,
+    "finishing": 54,
+    "tackling": 66,
+    "positioning": 68,
+    "heading": 57,
+    "composure": 60,
+    "workRate": 75,
+    "aggression": 20,
+    "goalkeeping": 21
+   },
+   "personality": {
+    "ambition": 19,
+    "temperament": 3,
+    "professionalism": 11,
+    "loyalty": 19
+   },
+   "fitness": 1,
+   "morale": 0.5757294108625501,
+   "shirt": 11
+  },
+  "p_05_12": {
+   "id": "p_05_12",
+   "name": "Tuna Uslu",
+   "age": 23,
+   "nationality": "Türkiye",
+   "role": "CM",
+   "altRoles": [
+    "DM"
+   ],
+   "foot": "B",
+   "attrs": {
+    "pace": 81,
+    "stamina": 78,
+    "passing": 80,
+    "vision": 78,
+    "dribbling": 71,
+    "finishing": 62,
+    "tackling": 72,
+    "positioning": 71,
+    "heading": 83,
+    "composure": 77,
+    "workRate": 86,
+    "aggression": 50,
+    "goalkeeping": 25
+   },
+   "personality": {
+    "ambition": 13,
+    "temperament": 18,
+    "professionalism": 7,
+    "loyalty": 20
+   },
+   "fitness": 1,
+   "morale": 0.5047801155596972,
+   "shirt": 12
+  },
+  "p_05_13": {
+   "id": "p_05_13",
+   "name": "Rafael Novak",
+   "age": 25,
+   "nationality": "Çekya",
+   "role": "CM",
+   "altRoles": [
+    "AM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 58,
+    "stamina": 61,
+    "passing": 69,
+    "vision": 74,
+    "dribbling": 63,
+    "finishing": 54,
+    "tackling": 65,
+    "positioning": 51,
+    "heading": 74,
+    "composure": 57,
+    "workRate": 69,
+    "aggression": 46,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 12,
+    "temperament": 3,
+    "professionalism": 9,
+    "loyalty": 13
+   },
+   "fitness": 1,
+   "morale": 0.6107414067373611,
+   "shirt": 13
+  },
+  "p_05_14": {
+   "id": "p_05_14",
+   "name": "Doruk Kalkan",
+   "age": 27,
+   "nationality": "Türkiye",
+   "role": "CM",
+   "altRoles": [],
+   "foot": "L",
+   "attrs": {
+    "pace": 56,
+    "stamina": 68,
+    "passing": 71,
+    "vision": 66,
+    "dribbling": 52,
+    "finishing": 50,
+    "tackling": 47,
+    "positioning": 66,
+    "heading": 58,
+    "composure": 65,
+    "workRate": 60,
+    "aggression": 46,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 15,
+    "temperament": 9,
+    "professionalism": 14,
+    "loyalty": 8
+   },
+   "fitness": 1,
+   "morale": 0.6358673520153388,
+   "shirt": 14
+  },
+  "p_05_15": {
+   "id": "p_05_15",
+   "name": "Ilgaz Varol",
+   "age": 18,
+   "nationality": "Türkiye",
+   "role": "AM",
+   "altRoles": [
+    "W"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 37,
+    "stamina": 54,
+    "passing": 63,
+    "vision": 58,
+    "dribbling": 57,
+    "finishing": 36,
+    "tackling": 28,
+    "positioning": 56,
+    "heading": 43,
+    "composure": 37,
+    "workRate": 43,
+    "aggression": 47,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 6,
+    "temperament": 11,
+    "professionalism": 9,
+    "loyalty": 5
+   },
+   "fitness": 1,
+   "morale": 0.7050567691912875,
+   "shirt": 15
+  },
+  "p_05_16": {
+   "id": "p_05_16",
+   "name": "Nazım Demirtaş",
+   "age": 30,
+   "nationality": "Türkiye",
+   "role": "W",
+   "altRoles": [
+    "ST"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 74,
+    "stamina": 78,
+    "passing": 45,
+    "vision": 55,
+    "dribbling": 62,
+    "finishing": 59,
+    "tackling": 41,
+    "positioning": 58,
+    "heading": 39,
+    "composure": 66,
+    "workRate": 61,
+    "aggression": 37,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 15,
+    "temperament": 10,
+    "professionalism": 17,
+    "loyalty": 4
+   },
+   "fitness": 1,
+   "morale": 0.7092027980834246,
+   "shirt": 16
+  },
+  "p_05_17": {
+   "id": "p_05_17",
+   "name": "Kaan Coşkun",
+   "age": 23,
+   "nationality": "Türkiye",
+   "role": "W",
+   "altRoles": [
+    "ST"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 65,
+    "stamina": 50,
+    "passing": 54,
+    "vision": 62,
+    "dribbling": 63,
+    "finishing": 45,
+    "tackling": 47,
+    "positioning": 60,
+    "heading": 40,
+    "composure": 54,
+    "workRate": 58,
+    "aggression": 45,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 17,
+    "temperament": 3,
+    "professionalism": 11,
+    "loyalty": 3
+   },
+   "fitness": 1,
+   "morale": 0.6751925834687427,
+   "shirt": 17
+  },
+  "p_05_18": {
+   "id": "p_05_18",
+   "name": "Metin Tekin",
+   "age": 32,
+   "nationality": "Türkiye",
+   "role": "W",
+   "altRoles": [
+    "FB"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 79,
+    "stamina": 59,
+    "passing": 51,
+    "vision": 60,
+    "dribbling": 71,
+    "finishing": 69,
+    "tackling": 40,
+    "positioning": 55,
+    "heading": 44,
+    "composure": 47,
+    "workRate": 53,
+    "aggression": 50,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 7,
+    "temperament": 17,
+    "professionalism": 5,
+    "loyalty": 5
+   },
+   "fitness": 1,
+   "morale": 0.5011790884309448,
+   "shirt": 18
+  },
+  "p_05_19": {
+   "id": "p_05_19",
+   "name": "Fırat Tunç",
+   "age": 29,
+   "nationality": "Türkiye",
+   "role": "ST",
+   "altRoles": [
+    "AM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 45,
+    "stamina": 50,
+    "passing": 50,
+    "vision": 58,
+    "dribbling": 57,
+    "finishing": 69,
+    "tackling": 37,
+    "positioning": 54,
+    "heading": 64,
+    "composure": 64,
+    "workRate": 49,
+    "aggression": 27,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 19,
+    "temperament": 7,
+    "professionalism": 6,
+    "loyalty": 8
+   },
+   "fitness": 1,
+   "morale": 0.5150845365715213,
+   "shirt": 19
+  },
+  "p_05_20": {
+   "id": "p_05_20",
+   "name": "Ferit Bulut",
+   "age": 21,
+   "nationality": "Türkiye",
+   "role": "ST",
+   "altRoles": [
+    "W"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 61,
+    "stamina": 53,
+    "passing": 49,
+    "vision": 68,
+    "dribbling": 55,
+    "finishing": 82,
+    "tackling": 52,
+    "positioning": 66,
+    "heading": 65,
+    "composure": 60,
+    "workRate": 75,
+    "aggression": 38,
+    "goalkeeping": 16
+   },
+   "personality": {
+    "ambition": 18,
+    "temperament": 9,
+    "professionalism": 12,
+    "loyalty": 9
+   },
+   "fitness": 1,
+   "morale": 0.550715641642455,
+   "shirt": 20
+  },
+  "p_05_21": {
+   "id": "p_05_21",
+   "name": "Harun Pehlivan",
+   "age": 29,
+   "nationality": "Türkiye",
+   "role": "ST",
+   "altRoles": [
+    "AM"
+   ],
+   "foot": "L",
+   "attrs": {
+    "pace": 51,
+    "stamina": 50,
+    "passing": 38,
+    "vision": 53,
+    "dribbling": 53,
+    "finishing": 52,
+    "tackling": 32,
+    "positioning": 54,
+    "heading": 51,
+    "composure": 63,
+    "workRate": 37,
+    "aggression": 53,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 20,
+    "temperament": 15,
+    "professionalism": 11,
+    "loyalty": 16
+   },
+   "fitness": 1,
+   "morale": 0.5351395171019249,
+   "shirt": 21
+  },
+  "p_05_22": {
+   "id": "p_05_22",
+   "name": "Tolga Yörük",
+   "age": 32,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [
+    "FB"
+   ],
+   "foot": "B",
+   "attrs": {
+    "pace": 70,
+    "stamina": 60,
+    "passing": 59,
+    "vision": 58,
+    "dribbling": 43,
+    "finishing": 33,
+    "tackling": 68,
+    "positioning": 76,
+    "heading": 70,
+    "composure": 60,
+    "workRate": 66,
+    "aggression": 59,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 16,
+    "temperament": 19,
+    "professionalism": 11,
+    "loyalty": 14
+   },
+   "fitness": 1,
+   "morale": 0.716221546230372,
+   "shirt": 22
+  },
+  "p_05_23": {
+   "id": "p_05_23",
+   "name": "Serkan Sarıkaya",
+   "age": 26,
+   "nationality": "Türkiye",
+   "role": "CM",
+   "altRoles": [
+    "AM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 65,
+    "stamina": 57,
+    "passing": 62,
+    "vision": 68,
+    "dribbling": 62,
+    "finishing": 58,
+    "tackling": 42,
+    "positioning": 65,
+    "heading": 59,
+    "composure": 52,
+    "workRate": 54,
+    "aggression": 32,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 6,
+    "temperament": 20,
+    "professionalism": 16,
+    "loyalty": 4
+   },
+   "fitness": 1,
+   "morale": 0.5574403806822374,
+   "shirt": 23
+  },
+  "p_06_01": {
+   "id": "p_06_01",
+   "name": "Bruno Varga",
+   "age": 30,
+   "nationality": "Senegal",
+   "role": "GK",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 42,
+    "stamina": 49,
+    "passing": 43,
+    "vision": 45,
+    "dribbling": 19,
+    "finishing": 15,
+    "tackling": 19,
+    "positioning": 60,
+    "heading": 66,
+    "composure": 61,
+    "workRate": 60,
+    "aggression": 35,
+    "goalkeeping": 63
+   },
+   "personality": {
+    "ambition": 20,
+    "temperament": 16,
+    "professionalism": 20,
+    "loyalty": 12
+   },
+   "fitness": 1,
+   "morale": 0.712255506310612,
+   "shirt": 1
+  },
+  "p_06_02": {
+   "id": "p_06_02",
+   "name": "Tuna Akdağ",
+   "age": 26,
+   "nationality": "Türkiye",
+   "role": "GK",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 34,
+    "stamina": 55,
+    "passing": 33,
+    "vision": 51,
+    "dribbling": 26,
+    "finishing": 15,
+    "tackling": 23,
+    "positioning": 61,
+    "heading": 42,
+    "composure": 44,
+    "workRate": 49,
+    "aggression": 64,
+    "goalkeeping": 61
+   },
+   "personality": {
+    "ambition": 6,
+    "temperament": 20,
+    "professionalism": 8,
+    "loyalty": 13
+   },
+   "fitness": 1,
+   "morale": 0.5339687554514967,
+   "shirt": 2
+  },
+  "p_06_03": {
+   "id": "p_06_03",
+   "name": "Gökay Coşkun",
+   "age": 21,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 52,
+    "stamina": 57,
+    "passing": 49,
+    "vision": 38,
+    "dribbling": 36,
+    "finishing": 19,
+    "tackling": 56,
+    "positioning": 67,
+    "heading": 64,
+    "composure": 54,
+    "workRate": 44,
+    "aggression": 47,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 9,
+    "temperament": 14,
+    "professionalism": 12,
+    "loyalty": 17
+   },
+   "fitness": 1,
+   "morale": 0.7158756286953576,
+   "shirt": 3
+  },
+  "p_06_04": {
+   "id": "p_06_04",
+   "name": "Harun Yörük",
+   "age": 34,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 38,
+    "stamina": 46,
+    "passing": 57,
+    "vision": 29,
+    "dribbling": 36,
+    "finishing": 28,
+    "tackling": 51,
+    "positioning": 43,
+    "heading": 61,
+    "composure": 44,
+    "workRate": 58,
+    "aggression": 47,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 9,
+    "temperament": 4,
+    "professionalism": 12,
+    "loyalty": 15
+   },
+   "fitness": 1,
+   "morale": 0.5464878379716538,
+   "shirt": 4
+  },
+  "p_06_05": {
+   "id": "p_06_05",
+   "name": "Taylan Bozkurt",
+   "age": 32,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 47,
+    "stamina": 54,
+    "passing": 45,
+    "vision": 36,
+    "dribbling": 41,
+    "finishing": 16,
+    "tackling": 54,
+    "positioning": 57,
+    "heading": 56,
+    "composure": 45,
+    "workRate": 51,
+    "aggression": 54,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 9,
+    "temperament": 18,
+    "professionalism": 10,
+    "loyalty": 4
+   },
+   "fitness": 1,
+   "morale": 0.5267282276763581,
+   "shirt": 5
+  },
+  "p_06_06": {
+   "id": "p_06_06",
+   "name": "Doruk Mutlu",
+   "age": 32,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 40,
+    "stamina": 46,
+    "passing": 52,
+    "vision": 57,
+    "dribbling": 57,
+    "finishing": 20,
+    "tackling": 65,
+    "positioning": 67,
+    "heading": 58,
+    "composure": 37,
+    "workRate": 59,
+    "aggression": 67,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 12,
+    "temperament": 13,
+    "professionalism": 7,
+    "loyalty": 10
+   },
+   "fitness": 1,
+   "morale": 0.5799781653913669,
+   "shirt": 6
+  },
+  "p_06_07": {
+   "id": "p_06_07",
+   "name": "Fırat Yörük",
+   "age": 30,
+   "nationality": "Türkiye",
+   "role": "FB",
+   "altRoles": [],
+   "foot": "L",
+   "attrs": {
+    "pace": 55,
+    "stamina": 63,
+    "passing": 68,
+    "vision": 55,
+    "dribbling": 51,
+    "finishing": 48,
+    "tackling": 59,
+    "positioning": 66,
+    "heading": 43,
+    "composure": 65,
+    "workRate": 67,
+    "aggression": 46,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 20,
+    "temperament": 11,
+    "professionalism": 4,
+    "loyalty": 3
+   },
+   "fitness": 1,
+   "morale": 0.6938033171463758,
+   "shirt": 7
+  },
+  "p_06_08": {
+   "id": "p_06_08",
+   "name": "Onur Eraslan",
+   "age": 21,
+   "nationality": "Türkiye",
+   "role": "FB",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 58,
+    "stamina": 53,
+    "passing": 55,
+    "vision": 50,
+    "dribbling": 52,
+    "finishing": 41,
+    "tackling": 60,
+    "positioning": 52,
+    "heading": 44,
+    "composure": 58,
+    "workRate": 44,
+    "aggression": 56,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 6,
+    "temperament": 9,
+    "professionalism": 12,
+    "loyalty": 16
+   },
+   "fitness": 1,
+   "morale": 0.500810019148048,
+   "shirt": 8
+  },
+  "p_06_09": {
+   "id": "p_06_09",
+   "name": "Ilgaz Hancı",
+   "age": 18,
+   "nationality": "Türkiye",
+   "role": "FB",
+   "altRoles": [
+    "CB"
+   ],
+   "foot": "B",
+   "attrs": {
+    "pace": 53,
+    "stamina": 60,
+    "passing": 47,
+    "vision": 50,
+    "dribbling": 53,
+    "finishing": 38,
+    "tackling": 57,
+    "positioning": 41,
+    "heading": 37,
+    "composure": 55,
+    "workRate": 44,
+    "aggression": 36,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 20,
+    "temperament": 7,
+    "professionalism": 12,
+    "loyalty": 8
+   },
+   "fitness": 1,
+   "morale": 0.6107833464629948,
+   "shirt": 9
+  },
+  "p_06_10": {
+   "id": "p_06_10",
+   "name": "Tomás Haugen",
+   "age": 21,
+   "nationality": "Brezilya",
+   "role": "DM",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 58,
+    "stamina": 48,
+    "passing": 55,
+    "vision": 49,
+    "dribbling": 69,
+    "finishing": 38,
+    "tackling": 63,
+    "positioning": 62,
+    "heading": 62,
+    "composure": 47,
+    "workRate": 69,
+    "aggression": 59,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 19,
+    "temperament": 6,
+    "professionalism": 16,
+    "loyalty": 10
+   },
+   "fitness": 1,
+   "morale": 0.6988896820694208,
+   "shirt": 10
+  },
+  "p_06_11": {
+   "id": "p_06_11",
+   "name": "Cenk Yalçın",
+   "age": 18,
+   "nationality": "Türkiye",
+   "role": "DM",
+   "altRoles": [
+    "CM"
+   ],
+   "foot": "L",
+   "attrs": {
+    "pace": 52,
+    "stamina": 40,
+    "passing": 44,
+    "vision": 44,
+    "dribbling": 36,
+    "finishing": 39,
+    "tackling": 55,
+    "positioning": 40,
+    "heading": 53,
+    "composure": 40,
+    "workRate": 48,
+    "aggression": 66,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 16,
+    "temperament": 20,
+    "professionalism": 17,
+    "loyalty": 11
+   },
+   "fitness": 1,
+   "morale": 0.6151421875110827,
+   "shirt": 11
+  },
+  "p_06_12": {
+   "id": "p_06_12",
+   "name": "Taylan Gürsoy",
+   "age": 27,
+   "nationality": "Türkiye",
+   "role": "CM",
+   "altRoles": [],
+   "foot": "B",
+   "attrs": {
+    "pace": 50,
+    "stamina": 47,
+    "passing": 53,
+    "vision": 57,
+    "dribbling": 41,
+    "finishing": 39,
+    "tackling": 52,
+    "positioning": 51,
+    "heading": 55,
+    "composure": 55,
+    "workRate": 44,
+    "aggression": 44,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 12,
+    "temperament": 9,
+    "professionalism": 11,
+    "loyalty": 6
+   },
+   "fitness": 1,
+   "morale": 0.6620603044284508,
+   "shirt": 12
+  },
+  "p_06_13": {
+   "id": "p_06_13",
+   "name": "Polat Mutlu",
+   "age": 32,
+   "nationality": "Türkiye",
+   "role": "CM",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 43,
+    "stamina": 59,
+    "passing": 47,
+    "vision": 64,
+    "dribbling": 49,
+    "finishing": 56,
+    "tackling": 38,
+    "positioning": 46,
+    "heading": 59,
+    "composure": 35,
+    "workRate": 63,
+    "aggression": 34,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 13,
+    "temperament": 10,
+    "professionalism": 16,
+    "loyalty": 19
+   },
+   "fitness": 1,
+   "morale": 0.6296473452239297,
+   "shirt": 13
+  },
+  "p_06_14": {
+   "id": "p_06_14",
+   "name": "Çağan Yalçın",
+   "age": 19,
+   "nationality": "Türkiye",
+   "role": "CM",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 59,
+    "stamina": 60,
+    "passing": 64,
+    "vision": 53,
+    "dribbling": 58,
+    "finishing": 39,
+    "tackling": 56,
+    "positioning": 42,
+    "heading": 53,
+    "composure": 50,
+    "workRate": 63,
+    "aggression": 29,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 10,
+    "temperament": 15,
+    "professionalism": 11,
+    "loyalty": 4
+   },
+   "fitness": 1,
+   "morale": 0.5913234621984884,
+   "shirt": 14
+  },
+  "p_06_15": {
+   "id": "p_06_15",
+   "name": "Erdem Uslu",
+   "age": 20,
+   "nationality": "Türkiye",
+   "role": "AM",
+   "altRoles": [
+    "W"
+   ],
+   "foot": "L",
+   "attrs": {
+    "pace": 41,
+    "stamina": 52,
+    "passing": 46,
+    "vision": 64,
+    "dribbling": 63,
+    "finishing": 59,
+    "tackling": 31,
+    "positioning": 43,
+    "heading": 50,
+    "composure": 66,
+    "workRate": 44,
+    "aggression": 40,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 4,
+    "temperament": 13,
+    "professionalism": 9,
+    "loyalty": 6
+   },
+   "fitness": 1,
+   "morale": 0.5286069838912226,
+   "shirt": 15
+  },
+  "p_06_16": {
+   "id": "p_06_16",
+   "name": "Eren Örs",
+   "age": 24,
+   "nationality": "Türkiye",
+   "role": "W",
+   "altRoles": [
+    "FB"
+   ],
+   "foot": "L",
+   "attrs": {
+    "pace": 84,
+    "stamina": 61,
+    "passing": 57,
+    "vision": 48,
+    "dribbling": 74,
+    "finishing": 63,
+    "tackling": 56,
+    "positioning": 44,
+    "heading": 41,
+    "composure": 50,
+    "workRate": 57,
+    "aggression": 80,
+    "goalkeeping": 17
+   },
+   "personality": {
+    "ambition": 10,
+    "temperament": 4,
+    "professionalism": 6,
+    "loyalty": 13
+   },
+   "fitness": 1,
+   "morale": 0.5970060988911428,
+   "shirt": 16
+  },
+  "p_06_17": {
+   "id": "p_06_17",
+   "name": "Selim Özkan",
+   "age": 33,
+   "nationality": "Türkiye",
+   "role": "W",
+   "altRoles": [
+    "AM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 73,
+    "stamina": 64,
+    "passing": 55,
+    "vision": 57,
+    "dribbling": 69,
+    "finishing": 61,
+    "tackling": 38,
+    "positioning": 59,
+    "heading": 52,
+    "composure": 62,
+    "workRate": 50,
+    "aggression": 38,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 11,
+    "temperament": 16,
+    "professionalism": 11,
+    "loyalty": 6
+   },
+   "fitness": 1,
+   "morale": 0.6490666049066931,
+   "shirt": 17
+  },
+  "p_06_18": {
+   "id": "p_06_18",
+   "name": "Levent Mutlu",
+   "age": 31,
+   "nationality": "Türkiye",
+   "role": "W",
+   "altRoles": [
+    "ST"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 73,
+    "stamina": 52,
+    "passing": 56,
+    "vision": 59,
+    "dribbling": 65,
+    "finishing": 60,
+    "tackling": 44,
+    "positioning": 49,
+    "heading": 59,
+    "composure": 69,
+    "workRate": 37,
+    "aggression": 54,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 12,
+    "temperament": 7,
+    "professionalism": 12,
+    "loyalty": 20
+   },
+   "fitness": 1,
+   "morale": 0.5007822550251149,
+   "shirt": 18
+  },
+  "p_06_19": {
+   "id": "p_06_19",
+   "name": "Doruk Aksoy",
+   "age": 20,
+   "nationality": "Türkiye",
+   "role": "ST",
+   "altRoles": [
+    "AM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 69,
+    "stamina": 65,
+    "passing": 73,
+    "vision": 68,
+    "dribbling": 67,
+    "finishing": 72,
+    "tackling": 37,
+    "positioning": 63,
+    "heading": 63,
+    "composure": 73,
+    "workRate": 67,
+    "aggression": 57,
+    "goalkeeping": 25
+   },
+   "personality": {
+    "ambition": 8,
+    "temperament": 18,
+    "professionalism": 18,
+    "loyalty": 17
+   },
+   "fitness": 1,
+   "morale": 0.5988800129853189,
+   "shirt": 19
+  },
+  "p_06_20": {
+   "id": "p_06_20",
+   "name": "Umut Erkoç",
+   "age": 28,
+   "nationality": "Türkiye",
+   "role": "ST",
+   "altRoles": [
+    "W"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 60,
+    "stamina": 53,
+    "passing": 61,
+    "vision": 58,
+    "dribbling": 58,
+    "finishing": 59,
+    "tackling": 35,
+    "positioning": 59,
+    "heading": 55,
+    "composure": 53,
+    "workRate": 57,
+    "aggression": 60,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 9,
+    "temperament": 11,
+    "professionalism": 9,
+    "loyalty": 12
+   },
+   "fitness": 1,
+   "morale": 0.5188928178395145,
+   "shirt": 20
+  },
+  "p_06_21": {
+   "id": "p_06_21",
+   "name": "Tuna Balcı",
+   "age": 30,
+   "nationality": "Türkiye",
+   "role": "ST",
+   "altRoles": [
+    "W"
+   ],
+   "foot": "L",
+   "attrs": {
+    "pace": 60,
+    "stamina": 52,
+    "passing": 65,
+    "vision": 49,
+    "dribbling": 69,
+    "finishing": 76,
+    "tackling": 44,
+    "positioning": 51,
+    "heading": 57,
+    "composure": 76,
+    "workRate": 54,
+    "aggression": 55,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 7,
+    "temperament": 3,
+    "professionalism": 9,
+    "loyalty": 14
+   },
+   "fitness": 1,
+   "morale": 0.7316440785070881,
+   "shirt": 21
+  },
+  "p_06_22": {
+   "id": "p_06_22",
+   "name": "Ozan Bulut",
+   "age": 34,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [
+    "FB"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 44,
+    "stamina": 40,
+    "passing": 40,
+    "vision": 32,
+    "dribbling": 29,
+    "finishing": 25,
+    "tackling": 59,
+    "positioning": 57,
+    "heading": 63,
+    "composure": 45,
+    "workRate": 60,
+    "aggression": 56,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 10,
+    "temperament": 12,
+    "professionalism": 11,
+    "loyalty": 9
+   },
+   "fitness": 1,
+   "morale": 0.6092929812148213,
+   "shirt": 22
+  },
+  "p_06_23": {
+   "id": "p_06_23",
+   "name": "Mikael Ruiz",
+   "age": 32,
+   "nationality": "Portekiz",
+   "role": "CM",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 45,
+    "stamina": 44,
+    "passing": 45,
+    "vision": 49,
+    "dribbling": 58,
+    "finishing": 52,
+    "tackling": 66,
+    "positioning": 41,
+    "heading": 50,
+    "composure": 60,
+    "workRate": 45,
+    "aggression": 65,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 18,
+    "temperament": 3,
+    "professionalism": 20,
+    "loyalty": 5
+   },
+   "fitness": 1,
+   "morale": 0.5095615693717264,
+   "shirt": 23
+  },
+  "p_07_01": {
+   "id": "p_07_01",
+   "name": "Sami Ruiz",
+   "age": 20,
+   "nationality": "Polonya",
+   "role": "GK",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 50,
+    "stamina": 62,
+    "passing": 57,
+    "vision": 80,
+    "dribbling": 38,
+    "finishing": 31,
+    "tackling": 40,
+    "positioning": 78,
+    "heading": 60,
+    "composure": 72,
+    "workRate": 74,
+    "aggression": 17,
+    "goalkeeping": 85
+   },
+   "personality": {
+    "ambition": 15,
+    "temperament": 6,
+    "professionalism": 19,
+    "loyalty": 17
+   },
+   "fitness": 1,
+   "morale": 0.7123611968709156,
+   "shirt": 1
+  },
+  "p_07_02": {
+   "id": "p_07_02",
+   "name": "Volkan Fidan",
+   "age": 20,
+   "nationality": "Türkiye",
+   "role": "GK",
+   "altRoles": [],
+   "foot": "L",
+   "attrs": {
+    "pace": 45,
+    "stamina": 56,
+    "passing": 43,
+    "vision": 57,
+    "dribbling": 37,
+    "finishing": 20,
+    "tackling": 34,
+    "positioning": 52,
+    "heading": 50,
+    "composure": 66,
+    "workRate": 63,
+    "aggression": 54,
+    "goalkeeping": 84
+   },
+   "personality": {
+    "ambition": 12,
+    "temperament": 9,
+    "professionalism": 20,
+    "loyalty": 19
+   },
+   "fitness": 1,
+   "morale": 0.5620871589635499,
+   "shirt": 2
+  },
+  "p_07_03": {
+   "id": "p_07_03",
+   "name": "Koray Kılınç",
+   "age": 32,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 50,
+    "stamina": 54,
+    "passing": 71,
+    "vision": 57,
+    "dribbling": 48,
+    "finishing": 36,
+    "tackling": 70,
+    "positioning": 78,
+    "heading": 76,
+    "composure": 60,
+    "workRate": 74,
+    "aggression": 38,
+    "goalkeeping": 17
+   },
+   "personality": {
+    "ambition": 20,
+    "temperament": 16,
+    "professionalism": 14,
+    "loyalty": 6
+   },
+   "fitness": 1,
+   "morale": 0.5302696456783451,
+   "shirt": 3
+  },
+  "p_07_04": {
+   "id": "p_07_04",
+   "name": "Deniz Karaca",
+   "age": 27,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [],
+   "foot": "L",
+   "attrs": {
+    "pace": 60,
+    "stamina": 66,
+    "passing": 62,
+    "vision": 44,
+    "dribbling": 49,
+    "finishing": 34,
+    "tackling": 76,
+    "positioning": 84,
+    "heading": 76,
+    "composure": 59,
+    "workRate": 61,
+    "aggression": 70,
+    "goalkeeping": 25
+   },
+   "personality": {
+    "ambition": 13,
+    "temperament": 4,
+    "professionalism": 16,
+    "loyalty": 6
+   },
+   "fitness": 1,
+   "morale": 0.5584816911141388,
+   "shirt": 4
+  },
+  "p_07_05": {
+   "id": "p_07_05",
+   "name": "Barış Oral",
+   "age": 24,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [
+    "DM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 64,
+    "stamina": 66,
+    "passing": 61,
+    "vision": 45,
+    "dribbling": 49,
+    "finishing": 33,
+    "tackling": 64,
+    "positioning": 75,
+    "heading": 77,
+    "composure": 73,
+    "workRate": 58,
+    "aggression": 29,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 17,
+    "temperament": 4,
+    "professionalism": 6,
+    "loyalty": 3
+   },
+   "fitness": 1,
+   "morale": 0.5526395438355394,
+   "shirt": 5
+  },
+  "p_07_06": {
+   "id": "p_07_06",
+   "name": "Umut Ocak",
+   "age": 21,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 54,
+    "stamina": 76,
+    "passing": 61,
+    "vision": 48,
+    "dribbling": 53,
+    "finishing": 53,
+    "tackling": 74,
+    "positioning": 80,
+    "heading": 73,
+    "composure": 62,
+    "workRate": 54,
+    "aggression": 81,
+    "goalkeeping": 18
+   },
+   "personality": {
+    "ambition": 9,
+    "temperament": 18,
+    "professionalism": 12,
+    "loyalty": 13
+   },
+   "fitness": 1,
+   "morale": 0.6145376880886033,
+   "shirt": 6
+  },
+  "p_07_07": {
+   "id": "p_07_07",
+   "name": "Ferit Fidan",
+   "age": 25,
+   "nationality": "Türkiye",
+   "role": "FB",
+   "altRoles": [
+    "CB"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 49,
+    "stamina": 63,
+    "passing": 70,
+    "vision": 59,
+    "dribbling": 60,
+    "finishing": 45,
+    "tackling": 62,
+    "positioning": 57,
+    "heading": 47,
+    "composure": 75,
+    "workRate": 58,
+    "aggression": 75,
+    "goalkeeping": 25
+   },
+   "personality": {
+    "ambition": 15,
+    "temperament": 3,
+    "professionalism": 5,
+    "loyalty": 9
+   },
+   "fitness": 1,
+   "morale": 0.5824961438192986,
+   "shirt": 7
+  },
+  "p_07_08": {
+   "id": "p_07_08",
+   "name": "Idrissa Okafor",
+   "age": 28,
+   "nationality": "Senegal",
+   "role": "FB",
+   "altRoles": [
+    "W"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 75,
+    "stamina": 71,
+    "passing": 68,
+    "vision": 48,
+    "dribbling": 64,
+    "finishing": 38,
+    "tackling": 80,
+    "positioning": 62,
+    "heading": 57,
+    "composure": 63,
+    "workRate": 52,
+    "aggression": 45,
+    "goalkeeping": 18
+   },
+   "personality": {
+    "ambition": 8,
+    "temperament": 9,
+    "professionalism": 18,
+    "loyalty": 12
+   },
+   "fitness": 1,
+   "morale": 0.7107211439288221,
+   "shirt": 8
+  },
+  "p_07_09": {
+   "id": "p_07_09",
+   "name": "Cem Uslu",
+   "age": 33,
+   "nationality": "Türkiye",
+   "role": "FB",
+   "altRoles": [
+    "W"
+   ],
+   "foot": "L",
+   "attrs": {
+    "pace": 69,
+    "stamina": 60,
+    "passing": 62,
+    "vision": 65,
+    "dribbling": 48,
+    "finishing": 49,
+    "tackling": 54,
+    "positioning": 47,
+    "heading": 51,
+    "composure": 60,
+    "workRate": 60,
+    "aggression": 69,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 9,
+    "temperament": 18,
+    "professionalism": 4,
+    "loyalty": 20
+   },
+   "fitness": 1,
+   "morale": 0.690552291169297,
+   "shirt": 9
+  },
+  "p_07_10": {
+   "id": "p_07_10",
+   "name": "Cem Fidan",
+   "age": 18,
+   "nationality": "Türkiye",
+   "role": "DM",
+   "altRoles": [
+    "CB"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 59,
+    "stamina": 46,
+    "passing": 57,
+    "vision": 55,
+    "dribbling": 41,
+    "finishing": 28,
+    "tackling": 56,
+    "positioning": 57,
+    "heading": 46,
+    "composure": 47,
+    "workRate": 46,
+    "aggression": 46,
+    "goalkeeping": 17
+   },
+   "personality": {
+    "ambition": 6,
+    "temperament": 15,
+    "professionalism": 18,
+    "loyalty": 13
+   },
+   "fitness": 1,
+   "morale": 0.6056373224128038,
+   "shirt": 10
+  },
+  "p_07_11": {
+   "id": "p_07_11",
+   "name": "Ferit Gündüz",
+   "age": 31,
+   "nationality": "Türkiye",
+   "role": "DM",
+   "altRoles": [
+    "CB"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 58,
+    "stamina": 64,
+    "passing": 60,
+    "vision": 49,
+    "dribbling": 53,
+    "finishing": 32,
+    "tackling": 63,
+    "positioning": 67,
+    "heading": 51,
+    "composure": 59,
+    "workRate": 57,
+    "aggression": 58,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 13,
+    "temperament": 10,
+    "professionalism": 11,
+    "loyalty": 11
+   },
+   "fitness": 1,
+   "morale": 0.6287828899803571,
+   "shirt": 11
+  },
+  "p_07_12": {
+   "id": "p_07_12",
+   "name": "Andrés Kowalski",
+   "age": 33,
+   "nationality": "Senegal",
+   "role": "CM",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 51,
+    "stamina": 56,
+    "passing": 64,
+    "vision": 41,
+    "dribbling": 47,
+    "finishing": 43,
+    "tackling": 53,
+    "positioning": 56,
+    "heading": 54,
+    "composure": 71,
+    "workRate": 57,
+    "aggression": 66,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 15,
+    "temperament": 20,
+    "professionalism": 15,
+    "loyalty": 9
+   },
+   "fitness": 1,
+   "morale": 0.5851949820062146,
+   "shirt": 12
+  },
+  "p_07_13": {
+   "id": "p_07_13",
+   "name": "Andrés Petrović",
+   "age": 21,
+   "nationality": "Sırbistan",
+   "role": "CM",
+   "altRoles": [
+    "AM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 60,
+    "stamina": 70,
+    "passing": 74,
+    "vision": 71,
+    "dribbling": 53,
+    "finishing": 59,
+    "tackling": 79,
+    "positioning": 61,
+    "heading": 65,
+    "composure": 52,
+    "workRate": 65,
+    "aggression": 33,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 20,
+    "temperament": 10,
+    "professionalism": 8,
+    "loyalty": 13
+   },
+   "fitness": 1,
+   "morale": 0.5237861039349809,
+   "shirt": 13
+  },
+  "p_07_14": {
+   "id": "p_07_14",
+   "name": "Taylan Tunç",
+   "age": 29,
+   "nationality": "Türkiye",
+   "role": "CM",
+   "altRoles": [
+    "DM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 61,
+    "stamina": 60,
+    "passing": 58,
+    "vision": 58,
+    "dribbling": 51,
+    "finishing": 53,
+    "tackling": 67,
+    "positioning": 67,
+    "heading": 59,
+    "composure": 61,
+    "workRate": 61,
+    "aggression": 73,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 17,
+    "temperament": 20,
+    "professionalism": 19,
+    "loyalty": 3
+   },
+   "fitness": 1,
+   "morale": 0.6856475110980682,
+   "shirt": 14
+  },
+  "p_07_15": {
+   "id": "p_07_15",
+   "name": "Kerem Tekin",
+   "age": 24,
+   "nationality": "Türkiye",
+   "role": "AM",
+   "altRoles": [
+    "W"
+   ],
+   "foot": "B",
+   "attrs": {
+    "pace": 51,
+    "stamina": 56,
+    "passing": 62,
+    "vision": 75,
+    "dribbling": 67,
+    "finishing": 54,
+    "tackling": 53,
+    "positioning": 63,
+    "heading": 61,
+    "composure": 61,
+    "workRate": 66,
+    "aggression": 50,
+    "goalkeeping": 17
+   },
+   "personality": {
+    "ambition": 4,
+    "temperament": 15,
+    "professionalism": 14,
+    "loyalty": 9
+   },
+   "fitness": 1,
+   "morale": 0.6923029973986559,
+   "shirt": 15
+  },
+  "p_07_16": {
+   "id": "p_07_16",
+   "name": "Rüzgar Çakır",
+   "age": 34,
+   "nationality": "Türkiye",
+   "role": "W",
+   "altRoles": [
+    "ST"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 43,
+    "stamina": 58,
+    "passing": 36,
+    "vision": 39,
+    "dribbling": 57,
+    "finishing": 54,
+    "tackling": 48,
+    "positioning": 44,
+    "heading": 31,
+    "composure": 69,
+    "workRate": 49,
+    "aggression": 41,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 18,
+    "temperament": 12,
+    "professionalism": 11,
+    "loyalty": 16
+   },
+   "fitness": 1,
+   "morale": 0.6034352647257037,
+   "shirt": 16
+  },
+  "p_07_17": {
+   "id": "p_07_17",
+   "name": "Tuna Pehlivan",
+   "age": 23,
+   "nationality": "Türkiye",
+   "role": "W",
+   "altRoles": [
+    "AM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 52,
+    "stamina": 68,
+    "passing": 73,
+    "vision": 73,
+    "dribbling": 74,
+    "finishing": 57,
+    "tackling": 44,
+    "positioning": 64,
+    "heading": 45,
+    "composure": 61,
+    "workRate": 58,
+    "aggression": 59,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 5,
+    "temperament": 20,
+    "professionalism": 8,
+    "loyalty": 14
+   },
+   "fitness": 1,
+   "morale": 0.7325052980449982,
+   "shirt": 17
+  },
+  "p_07_18": {
+   "id": "p_07_18",
+   "name": "Barış Aksoy",
+   "age": 32,
+   "nationality": "Türkiye",
+   "role": "W",
+   "altRoles": [
+    "AM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 61,
+    "stamina": 56,
+    "passing": 46,
+    "vision": 70,
+    "dribbling": 63,
+    "finishing": 56,
+    "tackling": 39,
+    "positioning": 51,
+    "heading": 57,
+    "composure": 64,
+    "workRate": 55,
+    "aggression": 57,
+    "goalkeeping": 25
+   },
+   "personality": {
+    "ambition": 16,
+    "temperament": 13,
+    "professionalism": 5,
+    "loyalty": 12
+   },
+   "fitness": 1,
+   "morale": 0.625353061594069,
+   "shirt": 18
+  },
+  "p_07_19": {
+   "id": "p_07_19",
+   "name": "Hakan Korkmaz",
+   "age": 33,
+   "nationality": "Türkiye",
+   "role": "ST",
+   "altRoles": [
+    "AM"
+   ],
+   "foot": "B",
+   "attrs": {
+    "pace": 64,
+    "stamina": 53,
+    "passing": 65,
+    "vision": 75,
+    "dribbling": 59,
+    "finishing": 86,
+    "tackling": 47,
+    "positioning": 52,
+    "heading": 73,
+    "composure": 74,
+    "workRate": 74,
+    "aggression": 55,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 15,
+    "temperament": 8,
+    "professionalism": 16,
+    "loyalty": 14
+   },
+   "fitness": 1,
+   "morale": 0.6483403422753327,
+   "shirt": 19
+  },
+  "p_07_20": {
+   "id": "p_07_20",
+   "name": "Nikola Bianchi",
+   "age": 31,
+   "nationality": "Portekiz",
+   "role": "ST",
+   "altRoles": [
+    "AM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 61,
+    "stamina": 63,
+    "passing": 57,
+    "vision": 50,
+    "dribbling": 66,
+    "finishing": 68,
+    "tackling": 42,
+    "positioning": 65,
+    "heading": 55,
+    "composure": 58,
+    "workRate": 61,
+    "aggression": 39,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 18,
+    "temperament": 12,
+    "professionalism": 4,
+    "loyalty": 15
+   },
+   "fitness": 1,
+   "morale": 0.7197429692023434,
+   "shirt": 20
+  },
+  "p_07_21": {
+   "id": "p_07_21",
+   "name": "Sami Kowalski",
+   "age": 28,
+   "nationality": "Brezilya",
+   "role": "ST",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 57,
+    "stamina": 53,
+    "passing": 41,
+    "vision": 58,
+    "dribbling": 48,
+    "finishing": 56,
+    "tackling": 34,
+    "positioning": 44,
+    "heading": 59,
+    "composure": 75,
+    "workRate": 39,
+    "aggression": 54,
+    "goalkeeping": 23
+   },
+   "personality": {
+    "ambition": 7,
+    "temperament": 5,
+    "professionalism": 11,
+    "loyalty": 11
+   },
+   "fitness": 1,
+   "morale": 0.7241947407601401,
+   "shirt": 21
+  },
+  "p_07_22": {
+   "id": "p_07_22",
+   "name": "Kutay Yazgan",
+   "age": 28,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [
+    "DM"
+   ],
+   "foot": "B",
+   "attrs": {
+    "pace": 45,
+    "stamina": 45,
+    "passing": 52,
+    "vision": 39,
+    "dribbling": 42,
+    "finishing": 32,
+    "tackling": 69,
+    "positioning": 68,
+    "heading": 59,
+    "composure": 38,
+    "workRate": 49,
+    "aggression": 48,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 12,
+    "temperament": 11,
+    "professionalism": 7,
+    "loyalty": 4
+   },
+   "fitness": 1,
+   "morale": 0.5870508110965602,
+   "shirt": 22
+  },
+  "p_07_23": {
+   "id": "p_07_23",
+   "name": "Halil Kılınç",
+   "age": 31,
+   "nationality": "Türkiye",
+   "role": "CM",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 62,
+    "stamina": 78,
+    "passing": 78,
+    "vision": 67,
+    "dribbling": 60,
+    "finishing": 68,
+    "tackling": 60,
+    "positioning": 56,
+    "heading": 62,
+    "composure": 51,
+    "workRate": 67,
+    "aggression": 54,
+    "goalkeeping": 16
+   },
+   "personality": {
+    "ambition": 13,
+    "temperament": 16,
+    "professionalism": 11,
+    "loyalty": 10
+   },
+   "fitness": 1,
+   "morale": 0.5734569090418518,
+   "shirt": 23
+  },
+  "p_08_01": {
+   "id": "p_08_01",
+   "name": "Volkan Tekin",
+   "age": 31,
+   "nationality": "Türkiye",
+   "role": "GK",
+   "altRoles": [],
+   "foot": "L",
+   "attrs": {
+    "pace": 48,
+    "stamina": 57,
+    "passing": 39,
+    "vision": 60,
+    "dribbling": 36,
+    "finishing": 33,
+    "tackling": 34,
+    "positioning": 58,
+    "heading": 43,
+    "composure": 55,
+    "workRate": 67,
+    "aggression": 72,
+    "goalkeeping": 91
+   },
+   "personality": {
+    "ambition": 9,
+    "temperament": 12,
+    "professionalism": 7,
+    "loyalty": 20
+   },
+   "fitness": 1,
+   "morale": 0.6649414553539827,
+   "shirt": 1
+  },
+  "p_08_02": {
+   "id": "p_08_02",
+   "name": "Sami Novak",
+   "age": 26,
+   "nationality": "Portekiz",
+   "role": "GK",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 41,
+    "stamina": 38,
+    "passing": 46,
+    "vision": 64,
+    "dribbling": 48,
+    "finishing": 15,
+    "tackling": 29,
+    "positioning": 62,
+    "heading": 36,
+    "composure": 57,
+    "workRate": 59,
+    "aggression": 27,
+    "goalkeeping": 71
+   },
+   "personality": {
+    "ambition": 13,
+    "temperament": 12,
+    "professionalism": 10,
+    "loyalty": 16
+   },
+   "fitness": 1,
+   "morale": 0.6643094888422638,
+   "shirt": 2
+  },
+  "p_08_03": {
+   "id": "p_08_03",
+   "name": "Eren Balcı",
+   "age": 23,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 63,
+    "stamina": 61,
+    "passing": 56,
+    "vision": 53,
+    "dribbling": 57,
+    "finishing": 34,
+    "tackling": 69,
+    "positioning": 72,
+    "heading": 84,
+    "composure": 69,
+    "workRate": 69,
+    "aggression": 42,
+    "goalkeeping": 21
+   },
+   "personality": {
+    "ambition": 14,
+    "temperament": 6,
+    "professionalism": 13,
+    "loyalty": 4
+   },
+   "fitness": 1,
+   "morale": 0.5063109177863225,
+   "shirt": 3
+  },
+  "p_08_04": {
+   "id": "p_08_04",
+   "name": "Onur Yazgan",
+   "age": 23,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [],
+   "foot": "L",
+   "attrs": {
+    "pace": 67,
+    "stamina": 55,
+    "passing": 51,
+    "vision": 45,
+    "dribbling": 49,
+    "finishing": 35,
+    "tackling": 64,
+    "positioning": 62,
+    "heading": 80,
+    "composure": 76,
+    "workRate": 63,
+    "aggression": 45,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 7,
+    "temperament": 13,
+    "professionalism": 9,
+    "loyalty": 6
+   },
+   "fitness": 1,
+   "morale": 0.5267637750948779,
+   "shirt": 4
+  },
+  "p_08_05": {
+   "id": "p_08_05",
+   "name": "Lars Varga",
+   "age": 21,
+   "nationality": "Sırbistan",
+   "role": "CB",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 62,
+    "stamina": 65,
+    "passing": 69,
+    "vision": 60,
+    "dribbling": 62,
+    "finishing": 36,
+    "tackling": 82,
+    "positioning": 79,
+    "heading": 72,
+    "composure": 64,
+    "workRate": 65,
+    "aggression": 63,
+    "goalkeeping": 18
+   },
+   "personality": {
+    "ambition": 20,
+    "temperament": 17,
+    "professionalism": 10,
+    "loyalty": 18
+   },
+   "fitness": 1,
+   "morale": 0.582185177016072,
+   "shirt": 5
+  },
+  "p_08_06": {
+   "id": "p_08_06",
+   "name": "Ilgaz Özkan",
+   "age": 25,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 59,
+    "stamina": 47,
+    "passing": 55,
+    "vision": 44,
+    "dribbling": 32,
+    "finishing": 32,
+    "tackling": 68,
+    "positioning": 63,
+    "heading": 72,
+    "composure": 52,
+    "workRate": 57,
+    "aggression": 67,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 5,
+    "temperament": 3,
+    "professionalism": 20,
+    "loyalty": 8
+   },
+   "fitness": 1,
+   "morale": 0.536640289647039,
+   "shirt": 6
+  },
+  "p_08_07": {
+   "id": "p_08_07",
+   "name": "Cenk Karaca",
+   "age": 18,
+   "nationality": "Türkiye",
+   "role": "FB",
+   "altRoles": [
+    "W"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 64,
+    "stamina": 72,
+    "passing": 60,
+    "vision": 62,
+    "dribbling": 48,
+    "finishing": 35,
+    "tackling": 60,
+    "positioning": 59,
+    "heading": 47,
+    "composure": 48,
+    "workRate": 49,
+    "aggression": 43,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 6,
+    "temperament": 8,
+    "professionalism": 20,
+    "loyalty": 18
+   },
+   "fitness": 1,
+   "morale": 0.6890409532934427,
+   "shirt": 7
+  },
+  "p_08_08": {
+   "id": "p_08_08",
+   "name": "Selim Yalçın",
+   "age": 18,
+   "nationality": "Türkiye",
+   "role": "FB",
+   "altRoles": [
+    "CB"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 61,
+    "stamina": 60,
+    "passing": 49,
+    "vision": 56,
+    "dribbling": 52,
+    "finishing": 31,
+    "tackling": 59,
+    "positioning": 51,
+    "heading": 57,
+    "composure": 50,
+    "workRate": 46,
+    "aggression": 50,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 4,
+    "temperament": 4,
+    "professionalism": 6,
+    "loyalty": 16
+   },
+   "fitness": 1,
+   "morale": 0.5420499663450755,
+   "shirt": 8
+  },
+  "p_08_09": {
+   "id": "p_08_09",
+   "name": "Selim Kalkan",
+   "age": 20,
+   "nationality": "Türkiye",
+   "role": "FB",
+   "altRoles": [
+    "W"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 57,
+    "stamina": 68,
+    "passing": 50,
+    "vision": 54,
+    "dribbling": 55,
+    "finishing": 31,
+    "tackling": 69,
+    "positioning": 55,
+    "heading": 52,
+    "composure": 59,
+    "workRate": 50,
+    "aggression": 42,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 9,
+    "temperament": 4,
+    "professionalism": 17,
+    "loyalty": 13
+   },
+   "fitness": 1,
+   "morale": 0.61780543345958,
+   "shirt": 9
+  },
+  "p_08_10": {
+   "id": "p_08_10",
+   "name": "Sarp Sezer",
+   "age": 28,
+   "nationality": "Türkiye",
+   "role": "DM",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 63,
+    "stamina": 52,
+    "passing": 44,
+    "vision": 66,
+    "dribbling": 60,
+    "finishing": 38,
+    "tackling": 76,
+    "positioning": 71,
+    "heading": 54,
+    "composure": 47,
+    "workRate": 57,
+    "aggression": 40,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 9,
+    "temperament": 16,
+    "professionalism": 18,
+    "loyalty": 3
+   },
+   "fitness": 1,
+   "morale": 0.717896458460018,
+   "shirt": 10
+  },
+  "p_08_11": {
+   "id": "p_08_11",
+   "name": "Metin Tunç",
+   "age": 23,
+   "nationality": "Türkiye",
+   "role": "DM",
+   "altRoles": [],
+   "foot": "L",
+   "attrs": {
+    "pace": 63,
+    "stamina": 60,
+    "passing": 54,
+    "vision": 44,
+    "dribbling": 52,
+    "finishing": 43,
+    "tackling": 65,
+    "positioning": 58,
+    "heading": 53,
+    "composure": 49,
+    "workRate": 66,
+    "aggression": 32,
+    "goalkeeping": 19
+   },
+   "personality": {
+    "ambition": 7,
+    "temperament": 4,
+    "professionalism": 5,
+    "loyalty": 11
+   },
+   "fitness": 1,
+   "morale": 0.6716772626386955,
+   "shirt": 11
+  },
+  "p_08_12": {
+   "id": "p_08_12",
+   "name": "Rüzgar Bozkurt",
+   "age": 27,
+   "nationality": "Türkiye",
+   "role": "CM",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 44,
+    "stamina": 64,
+    "passing": 68,
+    "vision": 66,
+    "dribbling": 42,
+    "finishing": 42,
+    "tackling": 56,
+    "positioning": 50,
+    "heading": 48,
+    "composure": 54,
+    "workRate": 63,
+    "aggression": 48,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 11,
+    "temperament": 18,
+    "professionalism": 4,
+    "loyalty": 7
+   },
+   "fitness": 1,
+   "morale": 0.6640045720851049,
+   "shirt": 12
+  },
+  "p_08_13": {
+   "id": "p_08_13",
+   "name": "Luca Haugen",
+   "age": 30,
+   "nationality": "Çekya",
+   "role": "CM",
+   "altRoles": [],
+   "foot": "L",
+   "attrs": {
+    "pace": 56,
+    "stamina": 62,
+    "passing": 62,
+    "vision": 59,
+    "dribbling": 40,
+    "finishing": 50,
+    "tackling": 61,
+    "positioning": 53,
+    "heading": 50,
+    "composure": 57,
+    "workRate": 77,
+    "aggression": 59,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 11,
+    "temperament": 19,
+    "professionalism": 15,
+    "loyalty": 10
+   },
+   "fitness": 1,
+   "morale": 0.7399698140798137,
+   "shirt": 13
+  },
+  "p_08_14": {
+   "id": "p_08_14",
+   "name": "Jonas Lindqvist",
+   "age": 22,
+   "nationality": "Portekiz",
+   "role": "CM",
+   "altRoles": [
+    "DM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 55,
+    "stamina": 67,
+    "passing": 55,
+    "vision": 48,
+    "dribbling": 49,
+    "finishing": 36,
+    "tackling": 49,
+    "positioning": 65,
+    "heading": 50,
+    "composure": 60,
+    "workRate": 48,
+    "aggression": 73,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 20,
+    "temperament": 14,
+    "professionalism": 7,
+    "loyalty": 20
+   },
+   "fitness": 1,
+   "morale": 0.7287124506547116,
+   "shirt": 14
+  },
+  "p_08_15": {
+   "id": "p_08_15",
+   "name": "İlker Nalbant",
+   "age": 18,
+   "nationality": "Türkiye",
+   "role": "AM",
+   "altRoles": [
+    "ST"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 54,
+    "stamina": 48,
+    "passing": 60,
+    "vision": 53,
+    "dribbling": 55,
+    "finishing": 54,
+    "tackling": 25,
+    "positioning": 54,
+    "heading": 46,
+    "composure": 47,
+    "workRate": 52,
+    "aggression": 68,
+    "goalkeeping": 18
+   },
+   "personality": {
+    "ambition": 19,
+    "temperament": 10,
+    "professionalism": 14,
+    "loyalty": 6
+   },
+   "fitness": 1,
+   "morale": 0.6090568410581909,
+   "shirt": 15
+  },
+  "p_08_16": {
+   "id": "p_08_16",
+   "name": "Ferit Erkoç",
+   "age": 30,
+   "nationality": "Türkiye",
+   "role": "W",
+   "altRoles": [
+    "ST"
+   ],
+   "foot": "L",
+   "attrs": {
+    "pace": 55,
+    "stamina": 41,
+    "passing": 50,
+    "vision": 71,
+    "dribbling": 74,
+    "finishing": 56,
+    "tackling": 49,
+    "positioning": 43,
+    "heading": 41,
+    "composure": 40,
+    "workRate": 44,
+    "aggression": 47,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 16,
+    "temperament": 15,
+    "professionalism": 12,
+    "loyalty": 15
+   },
+   "fitness": 1,
+   "morale": 0.523577687330544,
+   "shirt": 16
+  },
+  "p_08_17": {
+   "id": "p_08_17",
+   "name": "Arda Yalçın",
+   "age": 28,
+   "nationality": "Türkiye",
+   "role": "W",
+   "altRoles": [
+    "FB"
+   ],
+   "foot": "L",
+   "attrs": {
+    "pace": 68,
+    "stamina": 58,
+    "passing": 51,
+    "vision": 54,
+    "dribbling": 61,
+    "finishing": 50,
+    "tackling": 38,
+    "positioning": 62,
+    "heading": 47,
+    "composure": 44,
+    "workRate": 53,
+    "aggression": 51,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 13,
+    "temperament": 18,
+    "professionalism": 14,
+    "loyalty": 11
+   },
+   "fitness": 1,
+   "morale": 0.5405318366829306,
+   "shirt": 17
+  },
+  "p_08_18": {
+   "id": "p_08_18",
+   "name": "Fırat Nalbant",
+   "age": 30,
+   "nationality": "Türkiye",
+   "role": "W",
+   "altRoles": [
+    "ST"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 51,
+    "stamina": 52,
+    "passing": 53,
+    "vision": 64,
+    "dribbling": 72,
+    "finishing": 68,
+    "tackling": 58,
+    "positioning": 48,
+    "heading": 51,
+    "composure": 52,
+    "workRate": 48,
+    "aggression": 61,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 8,
+    "temperament": 12,
+    "professionalism": 12,
+    "loyalty": 6
+   },
+   "fitness": 1,
+   "morale": 0.5961047455202788,
+   "shirt": 18
+  },
+  "p_08_19": {
+   "id": "p_08_19",
+   "name": "Fırat Bulut",
+   "age": 32,
+   "nationality": "Türkiye",
+   "role": "ST",
+   "altRoles": [
+    "W"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 45,
+    "stamina": 60,
+    "passing": 54,
+    "vision": 70,
+    "dribbling": 56,
+    "finishing": 70,
+    "tackling": 26,
+    "positioning": 61,
+    "heading": 64,
+    "composure": 56,
+    "workRate": 52,
+    "aggression": 80,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 16,
+    "temperament": 10,
+    "professionalism": 15,
+    "loyalty": 18
+   },
+   "fitness": 1,
+   "morale": 0.6798502142191865,
+   "shirt": 19
+  },
+  "p_08_20": {
+   "id": "p_08_20",
+   "name": "Onur Bulut",
+   "age": 27,
+   "nationality": "Türkiye",
+   "role": "ST",
+   "altRoles": [],
+   "foot": "R",
+   "attrs": {
+    "pace": 54,
+    "stamina": 56,
+    "passing": 41,
+    "vision": 60,
+    "dribbling": 51,
+    "finishing": 70,
+    "tackling": 34,
+    "positioning": 48,
+    "heading": 66,
+    "composure": 68,
+    "workRate": 52,
+    "aggression": 56,
+    "goalkeeping": 25
+   },
+   "personality": {
+    "ambition": 12,
+    "temperament": 14,
+    "professionalism": 6,
+    "loyalty": 13
+   },
+   "fitness": 1,
+   "morale": 0.6358259173575789,
+   "shirt": 20
+  },
+  "p_08_21": {
+   "id": "p_08_21",
+   "name": "Eren Erkoç",
+   "age": 26,
+   "nationality": "Türkiye",
+   "role": "ST",
+   "altRoles": [],
+   "foot": "L",
+   "attrs": {
+    "pace": 70,
+    "stamina": 64,
+    "passing": 59,
+    "vision": 60,
+    "dribbling": 48,
+    "finishing": 73,
+    "tackling": 39,
+    "positioning": 36,
+    "heading": 61,
+    "composure": 61,
+    "workRate": 51,
+    "aggression": 18,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 7,
+    "temperament": 6,
+    "professionalism": 12,
+    "loyalty": 6
+   },
+   "fitness": 1,
+   "morale": 0.6244383804732934,
+   "shirt": 21
+  },
+  "p_08_22": {
+   "id": "p_08_22",
+   "name": "Taylan Ateş",
+   "age": 21,
+   "nationality": "Türkiye",
+   "role": "CB",
+   "altRoles": [
+    "FB"
+   ],
+   "foot": "L",
+   "attrs": {
+    "pace": 42,
+    "stamina": 51,
+    "passing": 47,
+    "vision": 15,
+    "dribbling": 40,
+    "finishing": 31,
+    "tackling": 57,
+    "positioning": 43,
+    "heading": 52,
+    "composure": 54,
+    "workRate": 44,
+    "aggression": 45,
+    "goalkeeping": 15
+   },
+   "personality": {
+    "ambition": 17,
+    "temperament": 16,
+    "professionalism": 19,
+    "loyalty": 11
+   },
+   "fitness": 1,
+   "morale": 0.5734461118117906,
+   "shirt": 22
+  },
+  "p_08_23": {
+   "id": "p_08_23",
+   "name": "Mert Kalkan",
+   "age": 25,
+   "nationality": "Türkiye",
+   "role": "CM",
+   "altRoles": [
+    "DM"
+   ],
+   "foot": "R",
+   "attrs": {
+    "pace": 68,
+    "stamina": 69,
+    "passing": 57,
+    "vision": 63,
+    "dribbling": 59,
+    "finishing": 45,
+    "tackling": 59,
+    "positioning": 62,
+    "heading": 57,
+    "composure": 55,
+    "workRate": 48,
+    "aggression": 17,
+    "goalkeeping": 25
+   },
+   "personality": {
+    "ambition": 18,
+    "temperament": 3,
+    "professionalism": 11,
+    "loyalty": 15
+   },
+   "fitness": 1,
+   "morale": 0.5505300333024934,
+   "shirt": 23
+  }
+ }
+}
