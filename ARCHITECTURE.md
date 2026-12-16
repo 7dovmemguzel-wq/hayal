@@ -50,3 +50,11 @@ Sürüm alanlı JSON, `.tmp`'ye yaz → fsync → yeniden adlandır (atomik), so
 - ADR-2: Maç içi müdahale = komut listesi + yeniden simülasyon (durum serileştirme yerine) — determinizmi basitçe korur.
 - ADR-3: Arayüz framework'ü yok (şimdilik).
 - ADR-4: Dünya verisi JSON (modlanabilir); lisanslı veri ileride aynı şemaya adaptörle girer.
+
+## ADR-5: iOS yerel istemci ve belirlenimci matematik (2026-12-16)
+
+- Hedef platform iOS: SwiftUI (ekranlar) + SpriteKit (yayın tarzı maç sahnesi, modern 8-bit karakterler).
+- Simülasyon çekirdeği `ios/HayalCore` Swift paketine taşındı (RNG, modeller, taktik tablosu, maç motoru, YZ menajer, analiz, bilgi aralıkları, toplu simülasyon). TS sürümü (`src/sim`) referans olarak kalır.
+- Motor `hayal-me-0.2`: platform libm'i yerine `detmath` (TS) / `DetMath.swift` kullanılır. Yalnızca IEEE-754'te her yerde aynı yuvarlanan + − × ÷ √ işlemleri; exp/log/atan/pow polinomla. Böylece aynı seed + komutlar iPhone'da, Linux sunucuda ve TS'de birebir aynı maçı üretir. Kanıt: `ParityTests` (8 maç, skor/pas/olay/konum özeti TS ile aynı).
+- İki dilde motor değişikliği aynı commit'te yapılır; parity değerleri yeniden üretilir: `npx tsx` ile TS'den alınıp `CoreTests.swift > ParityTests.ts` güncellenir.
+- Swift derleme (bulut): `docker run --rm -v $PWD/ios/HayalCore:/pkg -w /pkg swift:6.1-noble swift test`. Mac'te: `cd ios/HayalCore && swift test` veya Xcode.

@@ -15,13 +15,14 @@
  *  - Ofsayt yalnızca ara paslarında ve basitleştirilmiş zamanlama hatası olarak uygulanır.
  */
 import { Rng } from './rng';
+import { datan2pos, ddist, dexp, dpow, dpowi } from './detmath';
 import { FORMATIONS, LINE, MENTALITY, PASSING, PRESSING, WIDTH, roleFit } from './tactics';
 import type {
   Frames, MatchCommand, MatchEvent, MatchEventType, MatchInput, MatchResult, Player, PlayerMatchStats,
   Side, TacticPreset, TeamSetup, TeamStats,
 } from './types';
 
-export const ENGINE_VERSION = 'hayal-me-0.1';
+export const ENGINE_VERSION = 'hayal-me-0.2';
 /** Kare düzeni: [topX, topY, sahip, 22×(x,y), 22×kondisyon] */
 export const FRAME_STRIDE = 3 + 44 + 22;
 export const PITCH_L = 105;
@@ -69,7 +70,7 @@ interface Transit {
 }
 
 const clamp = (v: number, a: number, b: number) => (v < a ? a : v > b ? b : v);
-const dist = (ax: number, ay: number, bx: number, by: number) => Math.hypot(ax - bx, ay - by);
+const dist = ddist;
 
 function emptyStats(): TeamStats {
   return {
@@ -205,21 +206,21 @@ export class MatchSim {
     const gx = goalX(side);
     const d = dist(x, y, gx, PITCH_W / 2);
     const central = 1 - Math.min(1, Math.abs(y - PITCH_W / 2) / 34) * 0.5;
-    return 0.33 * Math.exp(-d / 14) * central + 0.004 * progOf(side, x);
+    return 0.33 * dexp(-d / 14) * central + 0.004 * progOf(side, x);
   }
 
   /** Şut gol beklentisi: mesafe, açı, baskı ve şutçu niteliği. */
   shotXg(shooter: OnPitch, side: Side): { xg: number; d: number; inBox: boolean } {
     const gx = goalX(side);
     const d = dist(shooter.x, shooter.y, gx, PITCH_W / 2);
-    const a1 = Math.atan2(PITCH_W / 2 - GOAL_HALF_W - shooter.y, Math.abs(gx - shooter.x) + 1e-6);
-    const a2 = Math.atan2(PITCH_W / 2 + GOAL_HALF_W - shooter.y, Math.abs(gx - shooter.x) + 1e-6);
+    const a1 = datan2pos(PITCH_W / 2 - GOAL_HALF_W - shooter.y, Math.abs(gx - shooter.x) + 1e-6);
+    const a2 = datan2pos(PITCH_W / 2 + GOAL_HALF_W - shooter.y, Math.abs(gx - shooter.x) + 1e-6);
     const angle = Math.abs(a2 - a1);
-    const angleF = Math.pow(Math.min(1, angle / 0.6), 0.85);
+    const angleF = dpow(Math.min(1, angle / 0.6), 0.85);
     const pressure = this.pressureOn(side, shooter.x, shooter.y);
     const cone = this.coneBlockers(side, shooter.x, shooter.y);
     const skill = (0.7 + 0.6 * this.attr(shooter, 'finishing') / 100) * (0.9 + 0.2 * this.attr(shooter, 'composure') / 100);
-    const xg = clamp(0.48 * Math.exp(-0.13 * d) * angleF * (1 - 0.35 * Math.min(1, pressure)) * Math.pow(0.72, cone) * skill, 0.005, 0.85);
+    const xg = clamp(0.48 * dexp(-0.13 * d) * angleF * (1 - 0.35 * Math.min(1, pressure)) * dpowi(0.72, cone) * skill, 0.005, 0.85);
     const inBox = progOf(side, shooter.x) * PITCH_L > PITCH_L - BOX_X && shooter.y > BOX_Y0 && shooter.y < BOX_Y1;
     return { xg, d, inBox };
   }
@@ -322,7 +323,7 @@ export class MatchSim {
           for (const o of free) { const z = zonal.get(o)!; const d = dist(z[0], z[1], a.x, a.y); if (d < bd) { bd = d; best = o; } }
           if (!best) continue;
           free.delete(best);
-          const vx = gx - a.x, vy = PITCH_W / 2 - a.y; const vl = Math.hypot(vx, vy) || 1;
+          const vx = gx - a.x, vy = PITCH_W / 2 - a.y; const vl = ddist(vx, vy, 0, 0) || 1;
           const tight = 1.2 + (1 - this.attr(best, 'positioning') / 100) * 2;
           marks.set(best, [a.x + (vx / vl) * tight, a.y + (vy / vl) * tight]);
         }
@@ -478,7 +479,7 @@ export class MatchSim {
       opts.push({ u, run: () => this.clear(o, side) });
     }
     const maxU = Math.max(...opts.map((x) => x.u));
-    const w = opts.map((x) => Math.exp((x.u - maxU) / T));
+    const w = opts.map((x) => dexp((x.u - maxU) / T));
     const i = this.rngDecide.weighted(w);
     opts[i].run();
     this.cooldown = ps.cooldown + (pressure > 0.5 ? 1 : 2);
