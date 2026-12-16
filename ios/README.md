@@ -25,5 +25,5 @@ xcodebuild -project Hayal.xcodeproj -scheme Hayal -destination 'platform=iOS Sim
 ## Durum (dürüst)
 
 - HayalCore: 22 Swift testi geçiyor (Linux, Swift 6.1). TS referansıyla 8 maçta bit düzeyinde aynı sonuç.
-- HayalApp: kod yazıldı, **henüz hiçbir Mac'te derlenmedi** (bulut ortamında SwiftUI/SpriteKit yok). İlk derlemede küçük hatalar çıkması beklenir.
+- HayalApp: 2026-12-16 Mac (Xcode 26.6, iPhone 17 simülatörü, iOS 26.5) üzerinde ilk denemede derlendi ve açıldı; macOS üzerinde HayalCore 22/22 test geçti.
 - Lig modlarından şu an yalnızca "Hazır ligde kulüp seç" → hazırlık → maç → sonuç akışı var; diğer iki mod ekranda "sıradaki adım" olarak işaretli.

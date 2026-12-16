@@ -11,3 +11,5 @@ ios/**/.build/
 ios/**/.swiftpm/
 *.xcodeproj/xcuserdata/
 DerivedData/
+ios/HayalApp/Hayal.xcodeproj/
+ios/HayalApp/build/
